@@ -477,6 +477,30 @@ export const fileImages = {
 /** Newest first. */
 export const filePosts = [
   {
+    slug: "cat-tree-removal-dubai",
+    title: "A cat tree at the end of a hallway",
+    excerpt: "Check no cat is inside, bag the loose parts, measure the tree and the hall, and note whether the posts come apart.",
+    publishedAt: "2026-11-28T18:00:05.000Z",
+    cover: "before-crew-arrives-cover",
+    services: ["junk-removal"],
+    seoTitle: "Measure the cat tree and the hall before it goes",
+    seoDescription: "Check no cat is inside, bag the loose parts, measure the tree and the hall, and note whether the posts come apart.",
+    ogTitle: "The tree, not the hall",
+    ogDescription: "A cat tree at the end of a hallway."
+  },
+  {
+    slug: "salon-end-of-day-waste-dubai",
+    title: "Salon waste bags at closing time",
+    excerpt: "Sort the closing pile into bagged waste, things that stay out of the bag, and a one-off load, then photograph the route out.",
+    publishedAt: "2026-11-28T18:00:00.000Z",
+    cover: "pickup-truck-loaded-with-waste-final",
+    services: ["waste-removal"],
+    seoTitle: "Sort the salon closing pile before you book a pickup",
+    seoDescription: "Sort the closing pile into bagged waste, things that stay out of the bag, and a one-off load, then photograph the route out.",
+    ogTitle: "The closing pile, sorted",
+    ogDescription: "Salon waste bags at closing time."
+  },
+  {
     slug: "plastic-playhouse-removal-dubai",
     title: "A plastic playhouse in a villa garden",
     excerpt: "Empty the plastic house, name how it meets the ground, and measure the path from where it stands to the gate.",

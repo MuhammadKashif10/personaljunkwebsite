@@ -460,6 +460,8 @@ The six original, unbranded editorial images below were generated for #22, #32 a
 | #F28 shop-back-room-cartons-dubai | cover, body | `COMPLETE` — existing warehouse cover reused for both 2026-11-27 (published repository post). The image is an organised warehouse with retained stock, a clearance zone and a route to a loading shutter. It does not show a shop back room, a trading counter, a carton stack or a service corridor. |
 | #C45 console-table-removal-dubai | cover, body | `COMPLETE` — existing furniture-by-doorway cover reused for both 2026-11-28 (published repository post). The image is a sofa, a chair, a cabinet and dismantled shelving beside a doorway. It does not show a hallway console table, a drawer, a hall wall or a mirror. |
 | #M32 plastic-playhouse-removal-dubai | cover, body | `COMPLETE` — existing patio-furniture cover reused for both 2026-11-28 (published repository post). The image is weathered outdoor chairs and a table beside stacked cushions and empty pots. It does not show a plastic playhouse, a door flap, a peg or a gate. |
+| #K22 salon-end-of-day-waste-dubai | cover, body | `COMPLETE` — existing tied-bags pickup cover reused for both 2026-11-28 (published repository post). The image is a pickup truck at a kerb with an open bed piled with tied black rubbish bags. It does not show a salon, hair, products or a back-of-house route. |
+| #A46 cat-tree-removal-dubai | cover, body | `COMPLETE` — existing grouped-items-by-an-open-door cover reused for both 2026-11-28 (published repository post). The image is boxes, an old chair, a small appliance and a rolled rug beside a clear path to an open apartment door. It does not show a cat tree, a hallway tree or any pet item. |
 | #N-17 water-heater-removal-dubai | cover, OG, body | `COMPLETE` — existing media reused 2026-10-16 (Media 73, 77) · a water-heater image would make a better future cover |
 | #6 end-of-tenancy | body | `NEEDED` |
 | #11 junk-gone-today | body | `NEEDED` |
@@ -499,6 +501,7 @@ The six original, unbranded editorial images below were generated for #22, #32 a
 
 | Date | Change |
 |---|---|
+| 2026-11-28 | Reused `pickup-truck-loaded-with-waste-final` for K22 and `before-crew-arrives-cover` for A46, each as cover and body. No generation, download or upload. Neither image shows its article’s subject, and each body caption says so. Both articles are published repository posts. |
 | 2026-11-28 | Set the C45 and M32 image rows to `PUBLISHED` repository posts after “Merge and live”. No generation, download or upload. The same inspected images remain. |
 | 2026-11-28 | Reused `old-furniture-disposal-cover` for C45 and `garden-furniture-disposal-dubai-cover` for M32, each as cover and body. No generation, download or upload. The table image is a sofa, a chair, a cabinet and shelving by a doorway, not a hallway console table. The house image is weathered patio furniture, not a plastic playhouse. Both articles are `REVIEW`, not `PUBLISHED`. |
 | 2026-11-27 | Set the A45 and F28 image rows to `PUBLISHED` repository posts after “Merge and live”. No generation, download or upload. The same inspected images remain. |

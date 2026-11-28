@@ -82,7 +82,7 @@ Walk the complete path in the same direction the item will travel. Begin at the 
 
 The narrowest measured opening is not automatically the only constraint. A component may fit through a doorway yet fail to rotate on the landing beyond it. A long rail may clear the lift width but not stand or angle within the cabin. Route planning is a sequence of shapes and turns, not a comparison of two single numbers.
 
-The [tower bulky-item guide](/blog/bulky-items-tower-dubai) covers service lifts and multi-stage building routes in greater detail. For a villa, the same principle applies across side passages, gates, steps and parked vehicles.
+The [tower bulky-item guide](/blog/bulky-items-tower-dubai) covers service lifts and multi-stage building routes in greater detail. For a villa, the same principle applies across side passages, gates, steps and parked vehicles. A tall cat tree in a narrow hallway is one example of an item where height and loose parts matter; the [cat-tree note](/blog/cat-tree-removal-dubai) applies this method to it.
 
 ### Clear temporary obstacles last, not first
 

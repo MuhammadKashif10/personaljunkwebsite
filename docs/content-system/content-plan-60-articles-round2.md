@@ -245,7 +245,9 @@ Set to `PUBLISHED` on 2026-11-28 after the owner said “Merge and live”. §5.
 
 ### Day 3 — Sunday 29 November 2026
 
-#### Slot A — `PROPOSED — pending owner approval` — Strong — K22
+#### Slot A — `PUBLISHED 2026-11-28` — Strong — K22
+
+Set to `PUBLISHED` on 2026-11-28 after the owner asked for it to be merged and live. §5.2 claim applied. The published count is 161.
 
 - **ID:** K22
 - **Primary keyword:** salon end of day waste collection dubai
@@ -258,7 +260,9 @@ Set to `PUBLISHED` on 2026-11-28 after the owner said “Merge and live”. §5.
 - **Internal links:** `/services/waste-removal` — anchor: “a waste collection for a one-off load”; `/blog/office-waste-collection-dubai`
 - **Why this slot:** Bagged general waste from a salon or barbershop at close, not clinical or hazardous waste, and not salon furniture. The office-waste guide stays on office loads.
 
-#### Slot B — `PROPOSED — pending owner approval` — Strong — A46
+#### Slot B — `PUBLISHED 2026-11-28` — Strong — A46
+
+Set to `PUBLISHED` on 2026-11-28 after the owner asked for it to be merged and live. §5.2 claim applied. The published count is 161.
 
 - **ID:** A46
 - **Primary keyword:** cat tree removal dubai
