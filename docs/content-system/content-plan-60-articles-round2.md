@@ -277,7 +277,9 @@ Set to `PUBLISHED` on 2026-11-28 after the owner asked for it to be merged and l
 
 ### Day 4 — Monday 30 November 2026
 
-#### Slot A — `PROPOSED — pending owner approval` — Strong — F29
+#### Slot A — `PUBLISHED 2026-11-29` — Strong — F29
+
+Set to `PUBLISHED` on 2026-11-29 after the owner asked for it to be merged and live. §5.2 claim applied. The published count is 163.
 
 - **ID:** F29
 - **Primary keyword:** marketplace seller cartons dubai
@@ -290,7 +292,9 @@ Set to `PUBLISHED` on 2026-11-28 after the owner asked for it to be merged and l
 - **Internal links:** `/services/junk-removal` — anchor: “cardboard collection from the home”; `/blog/shipping-cartons-filling-a-flat-dubai`; `/blog/product-boxes-not-moving-boxes-dubai`
 - **Why this slot:** Stock cartons from online selling, not one-off delivery boxes, not a house-move packing load, and not wet cardboard.
 
-#### Slot B — `PROPOSED — pending owner approval` — Strong — C46
+#### Slot B — `PUBLISHED 2026-11-29` — Strong — C46
+
+Set to `PUBLISHED` on 2026-11-29 after the owner asked for it to be merged and live. §5.2 claim applied. The published count is 163.
 
 - **ID:** C46
 - **Primary keyword:** bathroom vanity unit removal dubai
