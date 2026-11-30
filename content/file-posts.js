@@ -477,6 +477,30 @@ export const fileImages = {
 /** Newest first. */
 export const filePosts = [
   {
+    slug: "bathroom-vanity-unit-removal-dubai",
+    title: "A bathroom vanity unit",
+    excerpt: "Empty the cabinet, confirm any water connection has already been disconnected, measure the unit where it stands, and photograph it with the bathroom door.",
+    publishedAt: "2026-11-30T18:00:05.000Z",
+    cover: "old-furniture-disposal-cover",
+    services: ["furniture-removal"],
+    seoTitle: "Measure the vanity after it is already disconnected",
+    seoDescription: "Empty the cabinet, confirm any water connection has already been disconnected, measure the unit where it stands, and photograph it with the bathroom door.",
+    ogTitle: "The vanity, not the bathroom",
+    ogDescription: "A bathroom vanity unit."
+  },
+  {
+    slug: "marketplace-seller-cartons-dubai",
+    title: "Marketplace-seller cartons in a spare room",
+    excerpt: "Empty the cartons that still hold stock or orders, count the dry board in the spare room, and photograph the stack and the route to the door.",
+    publishedAt: "2026-11-30T18:00:00.000Z",
+    cover: "article-storage-room-clearance-dubai-cover",
+    services: ["junk-removal"],
+    seoTitle: "Count the seller cartons in the spare room before you book",
+    seoDescription: "Empty the cartons that still hold stock or orders, count the dry board in the spare room, and photograph the stack and the route to the door.",
+    ogTitle: "The spare room, not the shop",
+    ogDescription: "Marketplace-seller cartons in a spare room."
+  },
+  {
     slug: "cat-tree-removal-dubai",
     title: "A cat tree at the end of a hallway",
     excerpt: "Check no cat is inside, bag the loose parts, measure the tree and the hall, and note whether the posts come apart.",

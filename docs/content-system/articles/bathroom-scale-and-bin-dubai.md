@@ -78,7 +78,7 @@ Behind the door, where the door hits the bin, move the bin only if it moves with
 
 Under a sink, among bottles you are keeping, move the bottles you are keeping, then look at the bin. If a pipe blocks the lift and you would have to loosen a fitting to get the bin out, stop. Write “pipe in the way, bin not forced”. The pipe stays. The bin, if it will not come out, is photographed where it is.
 
-A scale half under a cabinet can be slid out if it slides by hand. If the cabinet is a fixed vanity and the scale is trapped, write “under the vanity, not pulled out”. Do not unscrew the vanity. Do not saw the plinth.
+A scale half under a cabinet can be slid out if it slides by hand. If the cabinet is a fixed vanity and the scale is trapped, write “under the vanity, not pulled out”. Do not unscrew the vanity. Do not saw the plinth. If the vanity itself is leaving, the [vanity-unit note](/blog/bathroom-vanity-unit-removal-dubai) is that unit, after disconnection has already been arranged. This note stays the scale and the bin.
 
 In a shared bathroom, do not leave the scale in the hall the night before to “get it out of the way”. The place you photograph is the place it leaves from. A bin you have not emptied does not belong in a corridor.
 
