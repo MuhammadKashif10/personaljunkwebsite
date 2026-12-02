@@ -301,7 +301,7 @@ export const services = [
       {
         heading: 'Clear-out loads and site work',
         paragraphs: [
-          'Storage rooms, [shop fit-outs being stripped](/services/commercial-junk-removal), small site clean-ups. These are quoted as a load, not per item, and can be a one-off visit or a repeat pickup while the work continues. Sacks of shredded paper that have to stay out of a furniture load are not that mixed site pile. The [shredded-paper note](/blog/shredded-paper-out-of-furniture-load-dubai) keeps those sacks off the desks. The closing-time bags of a small salon or barbershop are not a site pile either. The [salon closing-waste note](/blog/salon-end-of-day-waste-dubai) separates the ordinary bags, the products that stay out of them and a one-off load.'
+          'Storage rooms, [shop fit-outs being stripped](/services/commercial-junk-removal), small site clean-ups. These are quoted as a load, not per item, and can be a one-off visit or a repeat pickup while the work continues. Sacks of shredded paper that have to stay out of a furniture load are not that mixed site pile. The [shredded-paper note](/blog/shredded-paper-out-of-furniture-load-dubai) keeps those sacks off the desks. The closing-time bags of a small salon or barbershop are not a site pile either. The [salon closing-waste note](/blog/salon-end-of-day-waste-dubai) separates the ordinary bags, the products that stay out of them and a one-off load. The packaging and bagged waste of a cafe after it closes are not a site pile either. The [cafe closing-waste note](/blog/cafe-closing-waste-dubai) splits that pile into bagged waste, clean packaging, used takeaway boxes and wet waste, and names what stays out of the bags.'
         ]
       },
       {
@@ -355,7 +355,7 @@ export const services = [
           'Rusted loungers, a cracked plastic table, a sun-bleached rattan set. [Outdoor furniture](/services/furniture-removal) is loaded with the green waste in the same visit and [sorted with the rest at our yard](/about#disposal), so usable pieces can be passed on.',
           'Trampolines and outdoor play sets can also be collected and dismantled on site. The [trampoline removal guide](/blog/trampoline-removal-dubai) explains how to confirm ownership, show anchors and measure the route before the structure comes apart. A plastic playhouse on the lawn is not that trampoline. The [playhouse note](/blog/plastic-playhouse-removal-dubai) is the shell, the ground, and the path to the gate.',
           'Freestanding barbecue grills, smokers and patio heaters can join an approved outdoor load after every gas cylinder is detached and kept by the customer. The [BBQ grill disposal guide](/blog/bbq-grill-disposal-dubai) covers fuel, residue, fixed connections and access.',
-          'A hose reel by a villa tap is not the outdoor set and not a pile of cuttings. The [hose-reel note](/blog/garden-hose-reel-removal-dubai) drains the hose and leaves the tap on the wall.'
+          'A hose reel by a villa tap is not the outdoor set and not a pile of cuttings. The [hose-reel note](/blog/garden-hose-reel-removal-dubai) drains the hose and leaves the tap on the wall. A dog kennel that is coming out of a garden is not the outdoor set either. The [dog-kennel note](/blog/dog-kennel-removal-dubai) is the structure, the ground it sits on and the path to the gate.'
         ]
       },
       {

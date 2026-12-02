@@ -477,6 +477,30 @@ export const fileImages = {
 /** Newest first. */
 export const filePosts = [
   {
+    slug: "cafe-closing-waste-dubai",
+    title: "Cafe packaging waste after close",
+    excerpt: "Split the closing pile into bagged waste, clean packaging, used takeaway boxes and wet waste, keep sharp and liquid items out, and photograph the route.",
+    publishedAt: "2026-12-02T18:00:05.000Z",
+    cover: "pickup-truck-loaded-with-waste-final",
+    services: ["waste-removal"],
+    seoTitle: "Sort cafe packaging from bagged waste before a pickup",
+    seoDescription: "Split the closing pile into bagged waste, clean packaging, used takeaway boxes and wet waste, keep sharp and liquid items out, and photograph the route.",
+    ogTitle: "Packaging, bags and what stays out",
+    ogDescription: "Cafe packaging waste after close."
+  },
+  {
+    slug: "dog-kennel-removal-dubai",
+    title: "A dog kennel that is coming out",
+    excerpt: "Check nobody is using it, empty it, note what it is made of and how it sits on the ground, and measure the route to the gate before you book.",
+    publishedAt: "2026-12-02T18:00:00.000Z",
+    cover: "garden-furniture-disposal-dubai-cover",
+    services: ["junk-removal"],
+    seoTitle: "Empty the kennel and measure the route to the gate",
+    seoDescription: "Check nobody is using it, empty it, note what it is made of and how it sits on the ground, and measure the route to the gate before you book.",
+    ogTitle: "The kennel, not the garden",
+    ogDescription: "A dog kennel that is coming out."
+  },
+  {
     slug: "bathroom-vanity-unit-removal-dubai",
     title: "A bathroom vanity unit",
     excerpt: "Empty the cabinet, confirm any water connection has already been disconnected, measure the unit where it stands, and photograph it with the bathroom door.",
