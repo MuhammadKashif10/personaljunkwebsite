@@ -309,7 +309,9 @@ Set to `PUBLISHED` on 2026-11-30 after the owner asked for it to be merged and l
 
 ### Day 5 — Tuesday 1 December 2026
 
-#### Slot A — `PROPOSED — pending owner approval` — Strong — M33
+#### Slot A — `PUBLISHED 2026-12-02` — Strong — M33
+
+Set to `PUBLISHED` on 2026-12-02 as part of the Round 2 Day 5 batch, under the owner’s standing daily instruction to merge and publish. §5.2 claim applied. The published count is 165.
 
 - **ID:** M33
 - **Primary keyword:** dog kennel removal dubai
@@ -322,7 +324,11 @@ Set to `PUBLISHED` on 2026-11-30 after the owner asked for it to be merged and l
 - **Internal links:** `/blog/dubai-municipality-bulky-waste` — anchor: “whether it can go on a bulky-waste collection”; `/blog/pet-carrier-removal-dubai`
 - **Why this slot:** An outdoor kennel, not a plastic pet carrier and not a crate kept indoors. Useful where the municipal guide’s ground-level rule is the reader’s real question.
 
-#### Slot B — `PROPOSED — pending owner approval` — Strong — K23
+Note added 2026-12-02: the municipal bulky-waste guide, as published in this repository, states no ground-level rule, and it names furniture, appliances and electronics as its examples. The article therefore cites no such rule. It sends the reader to the guide and the official request for the eligibility question.
+
+#### Slot B — `PUBLISHED 2026-12-02` — Strong — K23
+
+Set to `PUBLISHED` on 2026-12-02 as part of the Round 2 Day 5 batch, under the owner’s standing daily instruction to merge and publish. §5.2 claim applied. The published count is 165.
 
 - **ID:** K23
 - **Primary keyword:** cafe closing waste collection dubai

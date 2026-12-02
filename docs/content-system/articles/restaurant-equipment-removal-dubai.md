@@ -1,6 +1,6 @@
 Restaurant equipment removal should begin only after ownership, food safety, utility disconnection and the handback scope are clear. Inventory every appliance and worktable, empty food and liquids, separate leased or reusable assets, arrange qualified disconnection, and confirm the loading route before the collection window.
 
-A clearance provider can assess approved, disconnected equipment and loose contents. That does not automatically include gas, electrical, refrigeration, plumbing or fire-system work; extraction dismantling; grease-trap service; deep cleaning; or removal of fitted kitchen fabric. Define those jobs separately and sequence them before physical collection.
+A clearance provider can assess approved, disconnected equipment and loose contents. That does not automatically include gas, electrical, refrigeration, plumbing or fire-system work; extraction dismantling; grease-trap service; deep cleaning; or removal of fitted kitchen fabric. Define those jobs separately and sequence them before physical collection. The packaging and bagged waste a cafe produces at the end of a trading day are not equipment. The [cafe closing-waste note](/blog/cafe-closing-waste-dubai) covers them.
 
 ## Start with the lease, asset register and handback scope
 
