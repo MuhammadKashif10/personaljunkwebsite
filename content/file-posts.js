@@ -477,6 +477,30 @@ export const fileImages = {
 /** Newest first. */
 export const filePosts = [
   {
+    slug: "catering-cartons-villa-dubai",
+    title: "Catering cartons after a villa gathering",
+    excerpt: "Split the pile into clean board, greasy boxes, things that belong to the caterer or a hire company, and the rest, then photograph the route out of the villa.",
+    publishedAt: "2026-12-03T18:00:05.000Z",
+    cover: "villa-clearance-groups",
+    services: ["junk-removal"],
+    seoTitle: "Sort catering cartons into four piles after a party",
+    seoDescription: "Split the pile into clean board, greasy boxes, things that belong to the caterer or a hire company, and the rest, then photograph the route out of the villa.",
+    ogTitle: "Four piles, not one heap",
+    ogDescription: "Catering cartons after a villa gathering."
+  },
+  {
+    slug: "car-seat-removal-dubai",
+    title: "A car seat the child has outgrown",
+    excerpt: "Settle that it is finished with, name the type, count the base and loose parts, leave the straps alone, and photograph it with the way out.",
+    publishedAt: "2026-12-03T18:00:00.000Z",
+    cover: "what-we-take-cover",
+    services: ["junk-removal"],
+    seoTitle: "Name the seat type and count its parts before a pickup",
+    seoDescription: "Settle that it is finished with, name the type, count the base and loose parts, leave the straps alone, and photograph it with the way out.",
+    ogTitle: "The seat, its base and its parts",
+    ogDescription: "A car seat the child has outgrown."
+  },
+  {
     slug: "cafe-closing-waste-dubai",
     title: "Cafe packaging waste after close",
     excerpt: "Split the closing pile into bagged waste, clean packaging, used takeaway boxes and wet waste, keep sharp and liquid items out, and photograph the route.",

@@ -124,7 +124,7 @@ Give each room a separate inventory, then combine them into one property-level s
 
 Sequence retained-item moves before disposal. Clear a protected path, then remove large approved pieces, smaller furniture and final loose groups. Do not create a villa-wide mixed pile that destroys the room-level decisions.
 
-If the clearance is for a handover, work backwards from the inspection and leave time for cleaning and repairs by the relevant providers. The [villa handover guide](/blog/villa-handover-clearance-dubai) covers that property-wide sequence.
+If the clearance is for a handover, work backwards from the inspection and leave time for cleaning and repairs by the relevant providers. The [villa handover guide](/blog/villa-handover-clearance-dubai) covers that property-wide sequence. Cartons left by a catered gathering in the same room are a separate, smaller job, and the [catering-carton note](/blog/catering-cartons-villa-dubai) covers the piles and the route out.
 
 ### Keep the room usable if clearance is phased
 

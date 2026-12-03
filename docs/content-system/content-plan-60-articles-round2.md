@@ -343,7 +343,11 @@ Set to `PUBLISHED` on 2026-12-02 as part of the Round 2 Day 5 batch, under the o
 
 ### Day 6 — Wednesday 2 December 2026
 
-#### Slot A — `PROPOSED — pending owner approval` — Strong — A47
+#### Slot A — `PUBLISHED 2026-12-03` — Strong — A47
+
+Set to `PUBLISHED` on 2026-12-03 as part of the Round 2 Day 6 batch, under the owner’s standing daily instruction to merge and publish. §5.2 claim applied. The published count is 167.
+
+Note added 2026-12-03: the plan’s “no invented donation or expiry rules” was followed. The article gives no donation, expiry, crash or safety rule and says so. The only external fact is that the municipal Waste Segregation Guide does not name a car seat.
 
 - **ID:** A47
 - **Primary keyword:** car seat removal dubai
@@ -356,7 +360,11 @@ Set to `PUBLISHED` on 2026-12-02 as part of the Round 2 Day 5 batch, under the o
 - **Internal links:** `/` — anchor: “add it to a junk collection”; `/blog/stroller-removal-dubai`; `/blog/high-chair-removal-dubai`
 - **Why this slot:** An outgrown car seat, not a stroller, high chair, playpen or baby cot (the cot stays DO NOT WRITE). No invented donation or expiry rules.
 
-#### Slot B — `PROPOSED — pending owner approval` — Adequate — F30
+#### Slot B — `PUBLISHED 2026-12-03` — Adequate — F30
+
+Set to `PUBLISHED` on 2026-12-03 as part of the Round 2 Day 6 batch, under the owner’s standing daily instruction to merge and publish. §5.2 claim applied. The published count is 167.
+
+Note added 2026-12-03: facts about cardboard, soiled paper, cartons, cans, foil trays, glass and gas cylinders were checked against Dubai Municipality’s Waste Segregation Guide on 2026-12-03. The article states no caterer, hire-company or community rule.
 
 - **ID:** F30
 - **Primary keyword:** catering cartons villa gathering dubai
