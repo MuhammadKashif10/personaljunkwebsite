@@ -466,6 +466,8 @@ The six original, unbranded editorial images below were generated for #22, #32 a
 | #C46 bathroom-vanity-unit-removal-dubai | cover, body | `COMPLETE` — existing furniture-by-doorway cover reused for both 2026-11-30 (published repository post). The image is a sofa, a chair, a cabinet and dismantled shelving beside a doorway. It does not show a bathroom vanity, a basin or a bathroom. |
 | #M33 dog-kennel-removal-dubai | cover, body | `COMPLETE` — existing garden-furniture cover reused for both 2026-12-02 (published repository post). The image is weathered outdoor chairs, a table, cushions and pots on a patio. It does not show a dog kennel, a doorway, a roof or a base. |
 | #K23 cafe-closing-waste-dubai | cover, body | `COMPLETE` — existing tied-bags pickup image reused for both 2026-12-02 (published repository post). The image is a white pickup at a kerb with tied black rubbish bags piled in its open bed. It does not show a cafe, sorted groups or a route out. |
+| #A47 car-seat-removal-dubai | cover, body | `COMPLETE` — existing what-we-take cover reused for both 2026-12-03 (published repository post). The image is a living room with a fabric sofa, stacked moving boxes and an appliance beside an open doorway. It does not show a car seat, a harness, a shell or a base.
+| #F30 catering-cartons-villa-dubai | cover, body | `COMPLETE` — existing villa-clearance-groups plan reused for both 2026-12-03 (published repository post). The image shows household items grouped beside a clear route through a villa to an open patio. It does not show cartons, a party or a caterer’s trays. |
 | #N-17 water-heater-removal-dubai | cover, OG, body | `COMPLETE` — existing media reused 2026-10-16 (Media 73, 77) · a water-heater image would make a better future cover |
 | #6 end-of-tenancy | body | `NEEDED` |
 | #11 junk-gone-today | body | `NEEDED` |
@@ -505,6 +507,7 @@ The six original, unbranded editorial images below were generated for #22, #32 a
 
 | Date | Change |
 |---|---|
+| 2026-12-03 | Reused `what-we-take-cover` for A47 and `villa-clearance-groups` for F30, each as cover and body. No generation, download or upload. Neither image shows its article’s subject, and each body caption says so. Both articles are published repository posts. |
 | 2026-12-02 | Reused `garden-furniture-disposal-dubai-cover` for M33 and `pickup-truck-loaded-with-waste-final` for K23, each as cover and body. No generation, download or upload. Neither image shows its article’s subject, and each body caption says so. Both articles are published repository posts. |
 | 2026-11-30 | Reused `article-storage-room-clearance-dubai-cover` for F29 and `old-furniture-disposal-cover` for C46, each as cover and body. No generation, download or upload. Neither image shows its article’s subject, and each body caption says so. Both articles are published repository posts. |
 | 2026-11-28 | Reused `pickup-truck-loaded-with-waste-final` for K22 and `before-crew-arrives-cover` for A46, each as cover and body. No generation, download or upload. Neither image shows its article’s subject, and each body caption says so. Both articles are published repository posts. |
