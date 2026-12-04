@@ -379,7 +379,11 @@ Note added 2026-12-03: facts about cardboard, soiled paper, cartons, cans, foil 
 
 ### Day 7 — Thursday 3 December 2026
 
-#### Slot A — `PROPOSED — pending owner approval` — Strong — C47
+#### Slot A — `PUBLISHED 2026-12-04` — Strong — C47
+
+Set to `PUBLISHED` on 2026-12-04 as part of the Round 2 Day 7 batch, under the owner’s standing daily instruction to merge and publish. §5.2 claim applied. The published count is 169.
+
+Note added 2026-12-04: the article rests on the municipal bulky-waste guide, the furniture-removal page and Dubai Municipality’s Waste Segregation Guide (checked 2026-12-04), which lists crockery and drinking glasses among the non-recyclable glass materials. It states no tenancy rule, no wall-fixing rule, no weight and no rule on where broken crockery goes.
 
 - **ID:** C47
 - **Primary keyword:** kitchen dresser removal dubai
@@ -392,7 +396,11 @@ Note added 2026-12-03: facts about cardboard, soiled paper, cartons, cans, foil 
 - **Internal links:** `/services/furniture-removal` — anchor: “furniture removal for a heavy cupboard”; `/blog/glass-display-cabinet-removal-dubai`; `/blog/freestanding-kitchen-trolley-dubai`
 - **Why this slot:** A kitchen dresser or plate cupboard, not a bookshelf (DO NOT WRITE), not a glass display cabinet, and not the kitchen trolley already published.
 
-#### Slot B — `PROPOSED — pending owner approval` — Strong — M34
+#### Slot B — `PUBLISHED 2026-12-04` — Strong — M34
+
+Set to `PUBLISHED` on 2026-12-04 as part of the Round 2 Day 7 batch, under the owner’s standing daily instruction to merge and publish. §5.2 claim applied. The published count is 169.
+
+Note added 2026-12-04: the plan expects the pool to be framed by the bulky-waste guide, but that guide contains no rule on a paddling pool, on where pool water may go or on ground-level staging. The article states none and says so. The Waste Segregation Guide (checked 2026-12-04) lists plastic toys as currently non-recyclable and does not name a pool, and the article does not say a pool is a toy.
 
 - **ID:** M34
 - **Primary keyword:** inflatable paddling pool removal dubai

@@ -1,6 +1,6 @@
 The item is one cooler box from a store room. Empty it, shut the lid, and keep that box as its own line. That is the job. The rest of the store is not. The rest of a garage is not. A list of what a household load can include is not.
 
-This note is the box. A packed apartment store, with shelves, boxes and a path to the door, is the [storage-room guide](/blog/storage-room-clearance-dubai). A villa garage, with tools, paint and a mixed inventory, is the [garage guide](/blog/garage-clearance-dubai). The list of what a household load can include is the [acceptance guide](/blog/what-we-take-dubai). Come back here when the question is one cooler box, what is still inside it, and whether the lid already closes.
+This note is the box. A packed apartment store, with shelves, boxes and a path to the door, is the [storage-room guide](/blog/storage-room-clearance-dubai). A villa garage, with tools, paint and a mixed inventory, is the [garage guide](/blog/garage-clearance-dubai). The list of what a household load can include is the [acceptance guide](/blog/what-we-take-dubai). A paddling pool from the same shed is not this box. The [paddling-pool note](/blog/inflatable-paddling-pool-removal-dubai) is the pool drained, dried and folded. Come back here when the question is one cooler box, what is still inside it, and whether the lid already closes.
 
 ## Make sure it is a cooler box
 

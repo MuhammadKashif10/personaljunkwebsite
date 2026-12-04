@@ -1,6 +1,6 @@
 A freestanding kitchen trolley is a piece of furniture on wheels. It leaves only when nothing is fixed to it, the drawers are empty, and it is clear of the oven, the hood and the fitted cabinets. It is not a kitchen, and it is not an appliance.
 
-A booking that says “the kitchen” will be read as units, a worktop and a cooker. If the object is a trolley, the note has to say trolley before anyone plans tools, a disconnection or a route.
+A booking that says “the kitchen” will be read as units, a worktop and a cooker. If the object is a trolley, the note has to say trolley before anyone plans tools, a disconnection or a route. A tall plate cupboard with shelves above and drawers below, rather than a unit on wheels, is the [kitchen-dresser note](/blog/kitchen-dresser-removal-dubai).
 
 ## Prove it is freestanding
 
