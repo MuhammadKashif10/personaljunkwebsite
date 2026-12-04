@@ -477,6 +477,30 @@ export const fileImages = {
 /** Newest first. */
 export const filePosts = [
   {
+    slug: "inflatable-paddling-pool-removal-dubai",
+    title: "An inflatable paddling pool, not a frame pool",
+    excerpt: "Drain it, press out the air, dry and fold it into one parcel, count the pump and extras as their own lines, and say in the first line that it is inflatable.",
+    publishedAt: "2026-12-04T18:00:05.000Z",
+    cover: "garden-furniture-disposal-dubai-cover",
+    services: ["junk-removal"],
+    seoTitle: "Drain, dry and fold the pool before you book a pickup",
+    seoDescription: "Drain it, press out the air, dry and fold it into one parcel, count the pump and extras as their own lines, and say in the first line that it is inflatable.",
+    ogTitle: "The pool that goes flat",
+    ogDescription: "An inflatable paddling pool, not a frame pool."
+  },
+  {
+    slug: "kitchen-dresser-removal-dubai",
+    title: "A kitchen dresser with the plates already packed",
+    excerpt: "Empty every drawer and shelf, check whether the top lifts off the base and whether it is fixed to the wall, measure it, and photograph it open and shut.",
+    publishedAt: "2026-12-04T18:00:00.000Z",
+    cover: "old-furniture-disposal-cover",
+    services: ["furniture-removal"],
+    seoTitle: "Check the top, the wall fixing and the depth before you book",
+    seoDescription: "Empty every drawer and shelf, check whether the top lifts off the base and whether it is fixed to the wall, measure it, and photograph it open and shut.",
+    ogTitle: "The dresser, not the crockery",
+    ogDescription: "A kitchen dresser with the plates already packed."
+  },
+  {
     slug: "catering-cartons-villa-dubai",
     title: "Catering cartons after a villa gathering",
     excerpt: "Split the pile into clean board, greasy boxes, things that belong to the caterer or a hire company, and the rest, then photograph the route out of the villa.",
