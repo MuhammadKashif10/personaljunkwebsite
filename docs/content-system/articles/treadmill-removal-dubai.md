@@ -68,7 +68,7 @@ Remove loose pins, resistance bands, collars and small attachments and place the
 
 List dumbbells, plates and bars separately. A small-looking stack can be dense, and loose plates should not be hidden in an unmarked box. Use sound containers that can support their contents and disclose what is inside. The provider must be able to assess the real load without discovering unexpected dense material at pickup.
 
-Multi-station machines need individual assessment. Photograph cables, weight stacks, frames, seats and every connection. Confirm whether the unit is free-standing and who will release any anchored part. This article does not promise removal from a commercial gym or technical dismantling of every machine; those facts must be agreed from the actual equipment and property.
+Multi-station machines need individual assessment. Photograph cables, weight stacks, frames, seats and every connection. Confirm whether the unit is free-standing and who will release any anchored part. This article does not promise removal from a commercial gym or technical dismantling of every machine; those facts must be agreed from the actual equipment and property. A standing punching bag is not a machine with a deck and a motor; the [punching-bag note](/blog/punching-bag-removal-dubai) is that one bag, its base and the route out.
 
 ## Keep collection separate from technical work
 

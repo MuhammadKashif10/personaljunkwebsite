@@ -415,7 +415,11 @@ Note added 2026-12-04: the plan expects the pool to be framed by the bulky-waste
 
 ### Day 8 — Friday 4 December 2026
 
-#### Slot A — `PROPOSED — pending owner approval` — Strong — K24
+#### Slot A — `PUBLISHED 2026-12-05` — Strong — K24
+
+Set to `PUBLISHED` on 2026-12-05 as part of the Round 2 Day 8 batch, under the owner’s standing daily instruction to merge and publish. §5.2 claim applied. The published count is 171.
+
+Note added 2026-12-05: the article rests on Dubai Municipality’s Waste Segregation Guide (checked 2026-12-05) and on the waste-removal, garbage-removal, commercial junk-removal and garden-waste pages. The guide names no flowers, stems, foliage, floral foam or cellophane, so the article states no container, recyclability or disposal rule for them and says so. It states no rule on where flower water may go and names building or community management as the place to ask.
 
 - **ID:** K24
 - **Primary keyword:** florist waste collection dubai
@@ -428,7 +432,11 @@ Note added 2026-12-04: the plan expects the pool to be framed by the bulky-waste
 - **Internal links:** `/services/waste-removal` — anchor: “a waste collection for the cut load”; `/blog/landscaping-waste-removal-dubai`; `/blog/grass-clippings-disposal-dubai`
 - **Why this slot:** Cut stems, sleeves and buckets from a florist, not villa garden waste, grass clippings or a landscaping load.
 
-#### Slot B — `PROPOSED — pending owner approval` — Strong — A48
+#### Slot B — `PUBLISHED 2026-12-05` — Strong — A48
+
+Set to `PUBLISHED` on 2026-12-05 as part of the Round 2 Day 8 batch, under the owner’s standing daily instruction to merge and publish. §5.2 claim applied. The published count is 171.
+
+Note added 2026-12-05: neither the municipal bulky-waste guide nor the Waste Segregation Guide (checked 2026-12-05) names a punching bag or any sports equipment. The article states no ground-level, staging, weight or draining rule, does not say a bag counts as furniture, and covers only a standing bag; a bag hung from a ceiling bracket is named as a different job.
 
 - **ID:** A48
 - **Primary keyword:** punching bag removal dubai

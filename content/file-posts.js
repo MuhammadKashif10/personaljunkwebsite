@@ -477,6 +477,30 @@ export const fileImages = {
 /** Newest first. */
 export const filePosts = [
   {
+    slug: "punching-bag-removal-dubai",
+    title: "A standing punching bag in a spare room",
+    excerpt: "Find out whether the base is empty, water or sand, check if the body separates, measure the bag and the route, and say in the first line that it is a standing bag.",
+    publishedAt: "2026-12-05T18:00:05.000Z",
+    cover: "bulky-item-tower-cover",
+    services: ["junk-removal"],
+    seoTitle: "Check the base fill and measure the route before you book",
+    seoDescription: "Find out whether the base is empty, water or sand, check if the body separates, measure the bag and the route, and say in the first line that it is a standing bag.",
+    ogTitle: "The bag, not the gym",
+    ogDescription: "A standing punching bag in a spare room."
+  },
+  {
+    slug: "florist-waste-collection-dubai",
+    title: "Florist stem and bucket waste",
+    excerpt: "Split stems, wrapping, foam and wire, buckets and cardboard into groups, empty the buckets, keep glass and blades apart, and photograph the pile and the route out.",
+    publishedAt: "2026-12-05T18:00:00.000Z",
+    cover: "warehouse-clearance-cover",
+    services: ["waste-removal"],
+    seoTitle: "Sort florist waste into groups before a pickup",
+    seoDescription: "Florist waste collection in Dubai: split stems, wrapping, foam and wire, buckets and cardboard, empty the buckets, keep glass apart, and photograph the pile and the way out.",
+    ogTitle: "Stems, sleeves and buckets",
+    ogDescription: "Florist stem and bucket waste."
+  },
+  {
     slug: "inflatable-paddling-pool-removal-dubai",
     title: "An inflatable paddling pool, not a frame pool",
     excerpt: "Drain it, press out the air, dry and fold it into one parcel, count the pump and extras as their own lines, and say in the first line that it is inflatable.",

@@ -1,6 +1,6 @@
 Grass clippings should be treated as a defined garden-waste load, not as an invisible extra at the bottom of a landscaping job. Before collection, let freshly cut grass drain, keep it separate from soil and chemicals, count the bags or containers, and show the route from the lawn to the vehicle.
 
-The practical issue is not only volume. Fresh clippings can hold water, compress into dense bags and hide stones, irrigation parts or other material. A useful quote therefore describes the finished load after mowing, not simply the size of the lawn.
+The practical issue is not only volume. Fresh clippings can hold water, compress into dense bags and hide stones, irrigation parts or other material. A useful quote therefore describes the finished load after mowing, not simply the size of the lawn. Cut flowers from a trading florist are not clippings; the [florist waste note](/blog/florist-waste-collection-dubai) covers stems, wrapping, foam and buckets.
 
 ## Decide who removes the clippings before mowing
 
