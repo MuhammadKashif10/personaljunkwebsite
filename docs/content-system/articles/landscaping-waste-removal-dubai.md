@@ -1,6 +1,6 @@
 A landscaping-waste collection should be planned before the pruning, planting or garden reset begins. Define who cuts and bags the material, separate green waste from soil, pots, timber and chemicals, keep the access route clear, and photograph the finished groups before requesting collection. A mixed mound described only as “garden waste” is difficult to assess and can contain material that needs a different route.
 
-The practical boundary is simple: a landscaper creates and controls the work area; a removal provider collects an agreed load. Cutting trees, digging, treating plants and completing landscape work are not automatically included in a waste-removal booking.
+The practical boundary is simple: a landscaper creates and controls the work area; a removal provider collects an agreed load. Cutting trees, digging, treating plants and completing landscape work are not automatically included in a waste-removal booking. The cut stems, wrapping and buckets behind a flower shop are not a landscaping load; the [florist waste note](/blog/florist-waste-collection-dubai) sorts that pile into groups.
 
 ## Agree the landscaping scope before work starts
 
