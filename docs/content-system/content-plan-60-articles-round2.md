@@ -451,7 +451,11 @@ Note added 2026-12-05: neither the municipal bulky-waste guide nor the Waste Seg
 
 ### Day 9 — Saturday 5 December 2026
 
-#### Slot A — `PROPOSED — pending owner approval` — Adequate — F31
+#### Slot A — `PUBLISHED 2026-12-07` — Adequate — F31
+
+Set to `PUBLISHED` on 2026-12-07 as part of the Round 2 Day 9 batch, under the owner’s standing daily instruction to merge and publish. §5.2 claim applied. The published count is 173.
+
+Note added 2026-12-07: reuses the already-verified Dubai Municipality Waste Segregation Guide summary published in `packing-material-disposal-dubai` and `what-dubai-bins-wont-take`. States no UAE record-retention rule and offers no confidential destruction or shredding certificate.
 
 - **ID:** F31
 - **Primary keyword:** archive cartons home office dubai
@@ -464,7 +468,11 @@ Note added 2026-12-05: neither the municipal bulky-waste guide nor the Waste Seg
 - **Internal links:** `/services/junk-removal` — anchor: “collect the cartons with the junk”; `/blog/magazine-file-holder-dubai`; `/blog/shredded-paper-out-of-furniture-load-dubai`
 - **Why this slot:** Closed archive cartons, not a magazine-file holder, not shredded paper inside a furniture load, and not a filing cabinet (DO NOT WRITE).
 
-#### Slot B — `PROPOSED — pending owner approval` — Strong — C48
+#### Slot B — `PUBLISHED 2026-12-07` — Strong — C48
+
+Set to `PUBLISHED` on 2026-12-07 as part of the Round 2 Day 9 batch, under the owner’s standing daily instruction to merge and publish. §5.2 claim applied. The published count is 173.
+
+Note added 2026-12-07: the article empties all bottles, liquids and glassware before collection, identifies drop-front flaps, loose glass shelves, bonded mirrored backs, light leads and built-in wine chillers, and states no alcohol-handling claim, weight or building rule.
 
 - **ID:** C48
 - **Primary keyword:** drinks cabinet removal dubai

@@ -477,6 +477,30 @@ export const fileImages = {
 /** Newest first. */
 export const filePosts = [
   {
+    slug: "drinks-cabinet-removal-dubai",
+    title: "A drinks cabinet from a living room",
+    excerpt: "Empty every bottle and glass, check for a drop-front flap, glass shelves, a mirrored back or an internal light cable, and measure the frame against the route out.",
+    publishedAt: "2026-12-07T18:00:05.000Z",
+    cover: "old-furniture-disposal-cover",
+    services: ["furniture-removal"],
+    seoTitle: "Empty bottles and measure the drinks cabinet before you book",
+    seoDescription: "Drinks cabinet removal in Dubai: empty every bottle and glass, check for a drop-front flap, glass shelves, a mirrored back or light cable, and measure the route.",
+    ogTitle: "The cabinet, emptied and measured",
+    ogDescription: "A drinks cabinet from a living room."
+  },
+  {
+    slug: "archive-cartons-home-office-dubai",
+    title: "Archive cartons from a home office",
+    excerpt: "Open every lid, check whose records are inside, separate empty flattened board from boxes still holding paper or binders, and count each group with the route out.",
+    publishedAt: "2026-12-07T18:00:00.000Z",
+    cover: "leaving-dubai-checklist-cover",
+    services: ["junk-removal"],
+    seoTitle: "Open and sort home-office archive cartons before a pickup",
+    seoDescription: "Archive cartons from a home office in Dubai: open every lid, check ownership, split empty flattened board from full paper boxes and binders, and photograph the route.",
+    ogTitle: "Cartons open, sorted and counted",
+    ogDescription: "Archive cartons from a home office."
+  },
+  {
     slug: "punching-bag-removal-dubai",
     title: "A standing punching bag in a spare room",
     excerpt: "Find out whether the base is empty, water or sand, check if the body separates, measure the bag and the route, and say in the first line that it is a standing bag.",

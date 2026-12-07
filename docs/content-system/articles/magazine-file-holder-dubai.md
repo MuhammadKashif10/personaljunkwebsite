@@ -18,7 +18,7 @@ A loose screen or a partition is not a holder. Screens that a floor is releasing
 
 A mannequin is not a holder. It is not given a URL here. If one is in the room, name it as a mannequin and keep it out of the photograph of the file.
 
-A cardboard carton that once held magazines is not a holder. Cartons, film and foam stay on the [guide to sorting packing material](/blog/packing-material-disposal-dubai). Do not stand a carton on its end and call it a file because magazines were in it. Do not hide the holder inside a carton and call the result boxes.
+A cardboard carton that once held magazines is not a holder. Cartons, film and foam stay on the [guide to sorting packing material](/blog/packing-material-disposal-dubai). Closed archive cartons from a home office, still lidded or holding files and binders, stay on the [archive-cartons note](/blog/archive-cartons-home-office-dubai). Do not stand a carton on its end and call it a file because magazines were in it. Do not hide the holder inside a carton and call the result boxes.
 
 A freestanding noticeboard, with pins in a cork face, is not a holder. The [noticeboard note](/blog/freestanding-noticeboard-removal-dubai) is that one board. Do not unpin it and call the face a magazine file.
 
