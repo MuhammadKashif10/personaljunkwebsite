@@ -477,6 +477,30 @@ export const fileImages = {
 /** Newest first. */
 export const filePosts = [
   {
+    slug: "bakery-waste-collection-dubai",
+    title: "Bakery trays and packaging at the end of the day",
+    excerpt: "Split trays and crates, sacks and cartons, unused packaging, greasy paper and food waste, keep supplier crates and kept trays apart, and photograph the pile and the way out.",
+    publishedAt: "2026-12-08T18:00:05.000Z",
+    cover: "pickup-truck-loaded-with-waste-final",
+    services: ["waste-removal"],
+    seoTitle: "Sort bakery trays, sacks and food waste before a pickup",
+    seoDescription: "Bakery waste collection in Dubai: split trays, sacks, cartons, greasy paper and food waste, keep supplier crates apart, keep oil and gas out, and photograph the route.",
+    ogTitle: "Trays, sacks and the bags at close",
+    ogDescription: "Bakery trays and packaging at the end of the day."
+  },
+  {
+    slug: "hanging-egg-chair-removal-dubai",
+    title: "A hanging egg chair",
+    excerpt: "Lift out the cushions, unhook the basket, check whether the stand comes apart, leave any ceiling hook in place, and measure the basket and stand against the route out.",
+    publishedAt: "2026-12-08T18:00:00.000Z",
+    cover: "garden-furniture-disposal-dubai-cover",
+    services: ["junk-removal"],
+    seoTitle: "Unhook the basket and measure the stand before you book",
+    seoDescription: "Hanging egg chair removal in Dubai: bag the cushions, unhook the basket, check whether the stand comes apart, leave a ceiling hook in place, and measure the route.",
+    ogTitle: "The basket, the hook and the stand",
+    ogDescription: "A hanging egg chair."
+  },
+  {
     slug: "drinks-cabinet-removal-dubai",
     title: "A drinks cabinet from a living room",
     excerpt: "Empty every bottle and glass, check for a drop-front flap, glass shelves, a mirrored back or an internal light cable, and measure the frame against the route out.",

@@ -487,7 +487,11 @@ Note added 2026-12-07: the article empties all bottles, liquids and glassware be
 
 ### Day 10 — Sunday 6 December 2026
 
-#### Slot A — `PROPOSED — pending owner approval` — Adequate — M35
+#### Slot A — `PUBLISHED 2026-12-08` — Adequate — M35
+
+Set to `PUBLISHED` on 2026-12-08 as part of the Round 2 Day 10 batch, under the owner’s standing daily instruction to merge and publish. §5.2 claim applied. The published count is 175.
+
+Note added 2026-12-08: the municipal bulky-waste guide names no hanging chair or stand, so the article states no eligibility or staging rule for one. A ceiling hook is left in place and its fate is left to the landlord or building management.
 
 - **ID:** M35
 - **Primary keyword:** hanging egg chair removal dubai
@@ -500,7 +504,11 @@ Note added 2026-12-07: the article empties all bottles, liquids and glassware be
 - **Internal links:** `/blog/dubai-municipality-bulky-waste` — anchor: “the bulky-waste guide”; `/blog/armchair-removal-dubai`; `/blog/balcony-clearance-dubai`
 - **Why this slot:** A hanging egg or swing chair, including its stand, not an indoor armchair and not a whole balcony clearance.
 
-#### Slot B — `PROPOSED — pending owner approval` — Adequate — K25
+#### Slot B — `PUBLISHED 2026-12-08` — Adequate — K25
+
+Set to `PUBLISHED` on 2026-12-08 as part of the Round 2 Day 10 batch, under the owner’s standing daily instruction to merge and publish. §5.2 claim applied. The published count is 175.
+
+Note added 2026-12-08: reuses only the Waste Segregation Guide lines already verified and published in `cafe-closing-waste-dubai` and `florist-waste-collection-dubai`. States no donation, cooking-oil, grease or flour-sack rule, and keeps supplier crates out of the load.
 
 - **ID:** K25
 - **Primary keyword:** bakery waste collection dubai
