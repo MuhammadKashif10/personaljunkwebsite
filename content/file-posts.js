@@ -477,6 +477,30 @@ export const fileImages = {
 /** Newest first. */
 export const filePosts = [
   {
+    slug: "movers-leftover-cartons-dubai",
+    title: "Cartons the movers did not take back",
+    excerpt: "Find out whose cartons are left, ask the mover in writing for a date, split the mover’s from yours and the full from the empty, then book the empties.",
+    publishedAt: "2026-12-10T18:00:05.000Z",
+    cover: "what-we-take-cover",
+    services: ["junk-removal"],
+    seoTitle: "Whose cartons are left? Check before you book a pickup",
+    seoDescription: "Movers’ leftover cartons in Dubai: check whose they are, ask the mover in writing for a date, keep the mover’s heap apart and book only the empty cartons that are yours.",
+    ogTitle: "The mover’s heap, yours, and the unchecked",
+    ogDescription: "Cartons the movers did not take back."
+  },
+  {
+    slug: "stepladder-removal-dubai",
+    title: "A stepladder that is being replaced",
+    excerpt: "Fold, lock and measure the ladder, say why it is going and whether a new one has arrived, check for damage and paint tins, and measure the route out of the cupboard.",
+    publishedAt: "2026-12-10T18:00:00.000Z",
+    cover: "garage-clearance-dubai-cover",
+    services: ["junk-removal"],
+    seoTitle: "Fold, lock and measure a stepladder before you book",
+    seoDescription: "Stepladder removal in Dubai: fold and lock it, measure it folded, say why it is going, keep paint tins out of the load, check the route and ask for a photo quote.",
+    ogTitle: "The fold, the stays and the route out",
+    ogDescription: "A stepladder that is being replaced."
+  },
+  {
     slug: "bakery-waste-collection-dubai",
     title: "Bakery trays and packaging at the end of the day",
     excerpt: "Split trays and crates, sacks and cartons, unused packaging, greasy paper and food waste, keep supplier crates and kept trays apart, and photograph the pile and the way out.",

@@ -1,6 +1,6 @@
 A bolt-together metal shelf should be emptied before anyone loosens the frame. Photograph it loaded and empty, confirm whether it is freestanding or fixed, label each level, and decide whether the complete rack fits the route. Do not remove random bolts from an upright structure and wait for it to lean.
 
-The shelves may hold light cartons, but the frame can become unstable as soon as a brace or the wrong shelf is released.
+The shelves may hold light cartons, but the frame can become unstable as soon as a brace or the wrong shelf is released. A folding stepladder that is being replaced is not a rack. The [stepladder note](/blog/stepladder-removal-dubai) covers its fold, its stays and the route out.
 
 ## Confirm which rack is leaving
 

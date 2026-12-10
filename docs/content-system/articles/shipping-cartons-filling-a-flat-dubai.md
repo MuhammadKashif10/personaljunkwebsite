@@ -4,7 +4,7 @@ A photo of one box does not describe a hall, a bedroom and a balcony full of car
 
 ## Separate this pile from a move
 
-The [packing-material guide](/blog/packing-material-disposal-dubai) owns the packaging left when someone has moved: mover-owned cartons, what to flatten, what a building recycling route can take, and the Municipality’s sort test for dry board versus board that is food-soiled or coated with plastic. Read that guide if you have just arrived or just left and the boxes are the remains of that move.
+The [packing-material guide](/blog/packing-material-disposal-dubai) owns the packaging left when someone has moved: mover-owned cartons, what to flatten, what a building recycling route can take, and the Municipality’s sort test for dry board versus board that is food-soiled or coated with plastic. Read that guide if you have just arrived or just left and the boxes are the remains of that move. If a moving crew has gone and left cartons you are not sure are yours, the [leftover-carton note](/blog/movers-leftover-cartons-dubai) is the place to start.
 
 Stay on this page if you still live in the flat and the cartons came from deliveries. A sofa that arrived last month, a washing machine the week before, and a run of online orders in between are one accumulating pile. They are not “leftover moving boxes”, and they should not be booked as if a mover were coming back for them.
 
