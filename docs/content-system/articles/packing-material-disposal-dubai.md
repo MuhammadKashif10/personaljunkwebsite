@@ -2,6 +2,8 @@ After a move, sort the packaging before arranging a pickup. Flatten clean, dry c
 
 ## Find out what the movers will collect
 
+If the crew has already gone and cartons are still standing in the room, the question is whose they are and when the mover will come for them. The [leftover-carton note](/blog/movers-leftover-cartons-dubai) takes that situation step by step, from the written message to the mover through the three heaps.
+
 Before dismantling every box, check the mover's agreement. Some boxes, crates, blankets or protective materials may belong to the moving company or be due for collection on a later visit. Keep those separate from material you own, and do not flatten or cut a carton the mover expects back in usable condition. If the agreement is silent, ask the mover directly rather than assuming the packaging is yours to discard.
 
 If you are still unpacking, choose a disposal date after the essential rooms are finished so the final quantity is visible. Booking too early leaves a second pile to deal with later, and two small collections are harder to arrange than one complete one.

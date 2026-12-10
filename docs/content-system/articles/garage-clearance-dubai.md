@@ -1,4 +1,4 @@
-A villa garage clearance starts with an inventory, not a truck. Garages mix ordinary furniture and cartons with tools, batteries, paint, garden supplies and property fixtures. Decide what stays, identify materials that need separate handling, and photograph both the contents and the carrying route. For a whole-home move, the garage should be part of the [villa clearance](/services/villa-clearance) quote rather than an afterthought.
+A villa garage clearance starts with an inventory, not a truck. Garages mix ordinary furniture and cartons with tools, batteries, paint, garden supplies and property fixtures. Decide what stays, identify materials that need separate handling, and photograph both the contents and the carrying route. A single folding stepladder that is being replaced is a smaller job than a garage, and the [stepladder note](/blog/stepladder-removal-dubai) covers it. For a whole-home move, the garage should be part of the [villa clearance](/services/villa-clearance) quote rather than an afterthought.
 
 ## Set the scope before pulling anything into the driveway
 

@@ -523,7 +523,11 @@ Note added 2026-12-08: reuses only the Waste Segregation Guide lines already ver
 
 ### Day 11 — Monday 7 December 2026
 
-#### Slot A — `PROPOSED — pending owner approval` — Adequate — A49
+#### Slot A — `PUBLISHED 2026-12-10` — Adequate — A49
+
+Set to `PUBLISHED` on 2026-12-10 as part of the Round 2 Day 11 batch, under the owner’s standing daily instruction to merge and publish. §5.2 claim applied. The published count is 177.
+
+Note added 2026-12-10: neither the municipal bulky-waste guide nor the Waste Segregation Guide (checked 2026-12-10) names a ladder or stepladder. The article states no ladder-specific disposal, container, recyclability, scrap or weight rule, does not say a ladder counts as furniture or as a tool, and covers only a folding household stepladder; a ladder fixed to a building is named as a different job. Bolt-together shelving, a folding ironing board and a whole garage stay with their own guides.
 
 - **ID:** A49
 - **Primary keyword:** stepladder removal dubai
@@ -536,7 +540,11 @@ Note added 2026-12-08: reuses only the Waste Segregation Guide lines already ver
 - **Internal links:** `/` — anchor: “include it in a junk collection”; `/blog/bolt-together-shelving-removal-dubai`
 - **Why this slot:** A household stepladder, not bolt-together shelving and not a ceiling fan (still blocked).
 
-#### Slot B — `PROPOSED — pending owner approval` — Strong — F32
+#### Slot B — `PUBLISHED 2026-12-10` — Strong — F32
+
+Set to `PUBLISHED` on 2026-12-10 as part of the Round 2 Day 11 batch, under the owner’s standing daily instruction to merge and publish. §5.2 claim applied. The published count is 177.
+
+Note added 2026-12-10: the Waste Segregation Guide (checked 2026-12-10) names no movers, moving cartons or rented cartons, so the article states no rule on who must remove leftover cartons, no deadline, no fee and no building rule. It sets out the ownership check, one dated written message to the mover, three heaps and a booking for the empty cartons that are yours only. The packing-material guide keeps the sort by material.
 
 - **ID:** F32
 - **Primary keyword:** movers leftover cartons dubai
