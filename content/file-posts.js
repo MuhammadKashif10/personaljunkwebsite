@@ -477,6 +477,30 @@ export const fileImages = {
 /** Newest first. */
 export const filePosts = [
   {
+    slug: "hammock-stand-removal-dubai",
+    title: "A hammock stand with the fabric already packed",
+    excerpt: "Keep the packed fabric and ropes as their own line, count the frame’s pieces, measure the longest one, check for rust and ties, and measure the route out of the balcony or garden.",
+    publishedAt: "2026-12-11T18:00:05.000Z",
+    cover: "garden-furniture-disposal-dubai-cover",
+    services: ["junk-removal"],
+    seoTitle: "Count the pieces and bag the fabric before you book",
+    seoDescription: "Hammock stand removal in Dubai: bag the fabric and ropes as their own line, count the pieces, measure the longest one, check for rust and ties, and ask for a photo quote.",
+    ogTitle: "The frame, the fabric and the route out",
+    ogDescription: "A hammock stand with the fabric already packed."
+  },
+  {
+    slug: "hallway-bench-removal-dubai",
+    title: "A hallway bench that blocks the door",
+    excerpt: "Measure the clear width beside the bench with the door open, say what kind of bench it is, empty it, check for fixings, and measure the hall and the lift it has to pass.",
+    publishedAt: "2026-12-11T18:00:00.000Z",
+    cover: "sofa-doorway-cover",
+    services: ["furniture-removal"],
+    seoTitle: "Measure the door and empty the bench before you book",
+    seoDescription: "Hallway bench removal in Dubai: measure the clear width beside it, name the kind of bench, empty the lid or drawers, check for fixings and ask for a photo quote.",
+    ogTitle: "The door, the bench and the clear width",
+    ogDescription: "A hallway bench that blocks the door."
+  },
+  {
     slug: "movers-leftover-cartons-dubai",
     title: "Cartons the movers did not take back",
     excerpt: "Find out whose cartons are left, ask the mover in writing for a date, split the mover’s from yours and the full from the empty, then book the empties.",

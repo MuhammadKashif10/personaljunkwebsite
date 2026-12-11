@@ -559,7 +559,11 @@ Note added 2026-12-10: the Waste Segregation Guide (checked 2026-12-10) names no
 
 ### Day 12 — Tuesday 8 December 2026
 
-#### Slot A — `PROPOSED — pending owner approval` — Adequate — C49
+#### Slot A — `PUBLISHED 2026-12-11` — Adequate — C49
+
+Set to `PUBLISHED` on 2026-12-11 as part of the Round 2 Day 12 batch, under the owner’s standing daily instruction to merge and publish. §5.2 claim applied. The published count is 179.
+
+Note added 2026-12-11: neither the municipal bulky-waste guide nor the Waste Segregation Guide (checked 2026-12-11) names a bench or a hall bench. The article states no bench-specific disposal, container, recyclability, wood or eligibility rule, does not say a bench counts as furniture for the municipal programme, and states no door or fixing standard; it asks the reader to measure the clear width beside the bench with the door open and to ask the landlord or building management about any fixing. The console table, the shoe cabinet, the coat stand and the waiting-room chair stack stay with their own notes.
 
 - **ID:** C49
 - **Primary keyword:** hallway bench removal dubai
@@ -572,7 +576,11 @@ Note added 2026-12-10: the Waste Segregation Guide (checked 2026-12-10) names no
 - **Internal links:** `/services/furniture-removal` — anchor: “furniture removal from a narrow hall”; `/blog/shoe-cabinet-removal-dubai`; `/blog/coat-stand-removal-dubai`
 - **Why this slot:** A hall bench, not a shoe cabinet, not a coat stand, and not a waiting-room chair stack.
 
-#### Slot B — `PROPOSED — pending owner approval` — Adequate — M36
+#### Slot B — `PUBLISHED 2026-12-11` — Adequate — M36
+
+Set to `PUBLISHED` on 2026-12-11 as part of the Round 2 Day 12 batch, under the owner’s standing daily instruction to merge and publish. §5.2 claim applied. The published count is 179.
+
+Note added 2026-12-11: neither the municipal bulky-waste guide nor the Waste Segregation Guide (checked 2026-12-11) names a hammock, a hammock stand or a hammock fabric. The article states no hammock-specific disposal, container, recyclability, scrap, fabric, weight-capacity or safety rule, does not say a hammock stand counts as furniture, outdoor furniture or equipment, and keeps the packed fabric as its own line. A hammock tied between trees or hung from wall hooks is named as a fixings job and not covered. The hanging egg chair, the garden-furniture set, the balcony clear-out and the trampoline stay with their own notes.
 
 - **ID:** M36
 - **Primary keyword:** hammock stand removal dubai

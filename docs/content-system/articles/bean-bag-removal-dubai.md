@@ -20,7 +20,7 @@ A floor cushion with no fill you can hear or feel moving, and no zip that opens 
 
 A child’s bean bag and an adult bean bag are the same kind of object. Write the size you see. Do not invent a second page because one of them is smaller. A whole children’s room, with more than this bag leaving, is not this page. The decluttering guide is the order for a small flat. A room being emptied as a room stays a room. One bag in that room can still use these steps.
 
-A hanging egg chair is not this bag; the [egg-chair note](/blog/hanging-egg-chair-removal-dubai) covers its basket, hook and stand. A hammock and a playpen are not this bag either. If one is in the room, name it as what it is and keep it out of the photograph of the bag.
+A hanging egg chair is not this bag; the [egg-chair note](/blog/hanging-egg-chair-removal-dubai) covers its basket, hook and stand. A hammock and a playpen are not this bag either, and a hammock frame is the [hammock-stand note](/blog/hammock-stand-removal-dubai). If one is in the room, name it as what it is and keep it out of the photograph of the bag.
 
 If you are not sure, write the shape and the fill. “Grey fabric, chair shape, zip, beads move when I press it” is enough. “Blue liner, cover missing, foam chips, split along the seam” is enough. A wrong name is worse than a plain description.
 
