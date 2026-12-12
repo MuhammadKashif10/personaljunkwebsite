@@ -1,6 +1,6 @@
 The item is one drying rack from a balcony. Empty it, try the fold it already has, and say whether it stands free or is still tied to the railing. That is the job. A balcony full of buckets, fans and old pots is not. An ironing board behind a bedroom door is not.
 
-This note is one rack. A mixed balcony, with several light pieces counted together, is the [balcony guide](/blog/balcony-clearance-dubai). What a household load can include, when the rack rides with other things, is the [acceptance list](/blog/what-we-take-dubai). Come back here when the question is one drying rack, the fold, and the railing or the balcony door.
+This note is one rack. A mixed balcony, with several light pieces counted together, is the [balcony guide](/blog/balcony-clearance-dubai). What a household load can include, when the rack rides with other things, is the [acceptance list](/blog/what-we-take-dubai). A rail on wheels that holds dry clothes on hangers, left after a move, is the [clothes-rail note](/blog/portable-clothes-rail-removal-dubai). Come back here when the question is one drying rack, the fold, and the railing or the balcony door.
 
 ## Make sure it is a drying rack
 

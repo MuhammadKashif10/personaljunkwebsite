@@ -595,7 +595,11 @@ Note added 2026-12-11: neither the municipal bulky-waste guide nor the Waste Seg
 
 ### Day 13 — Wednesday 9 December 2026
 
-#### Slot A — `PROPOSED — pending owner approval` — Adequate — K26
+#### Slot A — `PUBLISHED 2026-12-12` — Adequate — K26
+
+Set to `PUBLISHED` on 2026-12-12 as part of the Round 2 Day 13 batch, under the owner’s standing daily instruction to merge and publish. §5.2 claim applied. The published count is 181.
+
+Note added 2026-12-12: Dubai Municipality’s Waste Segregation Guide (checked 2026-12-12) lists schools under the institutional sector but names no classroom, exercise book, pupils’ work, display board, marker, glue, chalk or laboratory. The article states no school-specific, education-authority, records-retention, safeguarding, container, battery-collection or penalty rule, keeps pupils’ work apart for the school to decide, and quotes only guide lines that are printed in the guide. Furniture and school records stay with the school-office clearance guide, and a commercial gym or playground-equipment job is not covered.
 
 - **ID:** K26
 - **Primary keyword:** classroom waste after term dubai
@@ -608,7 +612,11 @@ Note added 2026-12-11: neither the municipal bulky-waste guide nor the Waste Seg
 - **Internal links:** `/services/waste-removal` — anchor: “a waste collection after term”; `/blog/school-office-clearance-dubai`
 - **Why this slot:** Bagged classroom waste after term, not a school-office furniture clearance and not a commercial gym or playground-equipment job.
 
-#### Slot B — `PROPOSED — pending owner approval` — Adequate — A50
+#### Slot B — `PUBLISHED 2026-12-12` — Adequate — A50
+
+Set to `PUBLISHED` on 2026-12-12 as part of the Round 2 Day 13 batch, under the owner’s standing daily instruction to merge and publish. §5.2 claim applied. The published count is 181.
+
+Note added 2026-12-12: neither the municipal bulky-waste guide nor the Waste Segregation Guide (checked 2026-12-12) names a clothes rail or a garment rail. The article states no rail-specific disposal, container, recyclability, scrap or eligibility rule and does not say a rail counts as furniture. Clothes stay `DO NOT WRITE`: the article quotes the guide’s single clothing line once, adds nothing to it and does not cover clothes. The coat stand, the drying rack and the wardrobe stay with their own notes.
 
 - **ID:** A50
 - **Primary keyword:** portable clothes rail removal dubai

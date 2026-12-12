@@ -477,6 +477,30 @@ export const fileImages = {
 /** Newest first. */
 export const filePosts = [
   {
+    slug: "portable-clothes-rail-removal-dubai",
+    title: "A portable clothes rail after a move",
+    excerpt: "Take everything off the rail, try the release on each upright, measure it extended and lowered, check the wheels, and list the hangers and covers on their own lines.",
+    publishedAt: "2026-12-12T18:00:05.000Z",
+    cover: "wardrobe-removal-cover",
+    services: ["junk-removal"],
+    seoTitle: "Describe and measure the clothes rail before you book",
+    seoDescription: "Portable clothes rail removal in Dubai: empty it, try the release, measure it and the wheels, then ask for a photo quote.",
+    ogTitle: "The rail, the wheels and the way out",
+    ogDescription: "A portable clothes rail after a move."
+  },
+  {
+    slug: "classroom-waste-after-term-dubai",
+    title: "Classroom waste after the term ends",
+    excerpt: "Split the room into paper, display leftovers, stationery and food, keep pupils’ work, batteries, paint and sharp items apart, and photograph the route before you ask for a collection.",
+    publishedAt: "2026-12-12T18:00:00.000Z",
+    cover: "pickup-truck-loaded-with-waste-final",
+    services: ["waste-removal"],
+    seoTitle: "Sort the classroom into groups before a term-end pickup",
+    seoDescription: "Classroom waste after term in Dubai: sort paper, craft leftovers and stationery, keep pupils’ work apart, then photograph.",
+    ogTitle: "The room, the groups and the way out",
+    ogDescription: "Classroom waste after the term ends."
+  },
+  {
     slug: "hammock-stand-removal-dubai",
     title: "A hammock stand with the fabric already packed",
     excerpt: "Keep the packed fabric and ropes as their own line, count the frame’s pieces, measure the longest one, check for rust and ties, and measure the route out of the balcony or garden.",
