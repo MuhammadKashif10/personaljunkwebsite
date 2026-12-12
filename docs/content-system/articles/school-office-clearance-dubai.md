@@ -1,6 +1,6 @@
 A school-office clearance should begin with authority and records, not with moving desks. Freeze the approved unwanted inventory, protect student and staff information, separate school assets from personal property, and schedule removal inside a confirmed access window when pupils and other site users are not on the route.
 
-The work may happen during a holiday or end-of-year change, but the calendar alone does not make the building empty or unrestricted. Facilities, safeguarding, IT, finance and the removal provider need one written scope before anything is loaded.
+The work may happen during a holiday or end-of-year change, but the calendar alone does not make the building empty or unrestricted. Facilities, safeguarding, IT, finance and the removal provider need one written scope before anything is loaded. The paper, display leftovers and bagged waste of a classroom at the end of term are not this office clearance. The [classroom-waste note](/blog/classroom-waste-after-term-dubai) is that pile.
 
 ## Name the decision-makers and the controlled areas
 
