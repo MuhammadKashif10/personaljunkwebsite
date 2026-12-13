@@ -1,4 +1,4 @@
-An L-shaped sofa should be planned as a set of connected sections, not as one rectangular object. Identify every module, find the intended connection points, measure the largest rigid section and trace it through every turn from the room to the collection vehicle before anything is pulled apart.
+An L-shaped sofa should be planned as a set of connected sections, not as one rectangular object. Identify every module, find the intended connection points, measure the largest rigid section and trace it through every turn from the room to the collection vehicle before anything is pulled apart. A chaise longue that stands alone, with no other sections, is the [chaise longue note](/blog/chaise-longue-removal-dubai).
 
 The useful question is not simply whether the complete sofa fits through the door. It is whether the sofa separates as designed, what each released section measures, and whether those sections can turn through the approved building route without damage or unsafe improvisation.
 

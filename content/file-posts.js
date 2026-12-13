@@ -477,6 +477,30 @@ export const fileImages = {
 /** Newest first. */
 export const filePosts = [
   {
+    slug: "chaise-longue-removal-dubai",
+    title: "A chaise longue that will not turn the corner",
+    excerpt: "Empty it, try the legs once, measure the length and the open end, walk the route with the tape and photograph the tightest turn before you ask for a collection.",
+    publishedAt: "2026-12-13T18:00:05.000Z",
+    cover: "sofa-doorway-cover",
+    services: ["furniture-removal"],
+    seoTitle: "Measure the chaise longue and the turn before you book",
+    seoDescription: "Chaise longue removal in Dubai: empty it, try the legs, measure it and the route, then ask for a photo quote.",
+    ogTitle: "The chaise, the legs and the turn",
+    ogDescription: "A chaise longue that will not turn the corner."
+  },
+  {
+    slug: "party-rubbish-chute-dubai",
+    title: "Party rubbish the chute will not take",
+    excerpt: "Stop at the chute door, sort the pile into bottles, cups, wet bags and decorations, keep canisters and hired items apart, and count the bags before you ask for a collection.",
+    publishedAt: "2026-12-13T18:00:00.000Z",
+    cover: "weekend-junk-removal-cover",
+    services: ["junk-removal"],
+    seoTitle: "Sort party rubbish into groups when the chute is full",
+    seoDescription: "Party rubbish the chute will not take in Dubai: sort bottles, cups and wet bags, keep canisters apart, then ask for a pickup.",
+    ogTitle: "The pile, the groups and the way out",
+    ogDescription: "Party rubbish the chute will not take."
+  },
+  {
     slug: "portable-clothes-rail-removal-dubai",
     title: "A portable clothes rail after a move",
     excerpt: "Take everything off the rail, try the release on each upright, measure it extended and lowered, check the wheels, and list the hangers and covers on their own lines.",
