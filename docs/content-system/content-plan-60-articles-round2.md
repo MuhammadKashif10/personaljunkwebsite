@@ -631,7 +631,11 @@ Note added 2026-12-12: neither the municipal bulky-waste guide nor the Waste Seg
 
 ### Day 14 — Thursday 10 December 2026
 
-#### Slot A — `PROPOSED — pending owner approval` — Strong — F33
+#### Slot A — `PUBLISHED 2026-12-13` — Strong — F33
+
+Set to `PUBLISHED` on 2026-12-13 as part of the Round 2 Day 14 batch, under the owner’s standing daily instruction to merge and publish. §5.2 claim applied. The published count is 183.
+
+Note added 2026-12-13: Dubai Municipality’s Waste Segregation Guide (checked 2026-12-13) names no party, balloon, party popper or chute. The article states no chute rule of its own and no building rule, and says what the published bins guide already says about chutes. It states only lines printed in the guide (drink cans, soda and water bottles and glass bottles recyclable; drinking glasses, paper cups, polystyrene cups and plates and glittered gift wrap not; aerosols and helium cylinders listed as non-recyclable metal; batteries to an Oasis or approved e-waste company). Duvets and pillows stay with the bedding note, caterer cartons stay with F30, and the general bins rules stay with the bins guide.
 
 - **ID:** F33
 - **Primary keyword:** party rubbish chute will not take dubai
@@ -644,7 +648,11 @@ Note added 2026-12-12: neither the municipal bulky-waste guide nor the Waste Seg
 - **Internal links:** `/services/junk-removal` — anchor: “a rubbish removal when the chute is the limit”; `/blog/duvets-that-will-not-fit-a-chute-dubai`; `/blog/what-dubai-bins-wont-take`
 - **Why this slot:** Bagged party rubbish that will not go down a chute, not a duvet/pillow chute piece and not the general “what bins will not take” guide.
 
-#### Slot B — `PROPOSED — pending owner approval` — Strong — C50
+#### Slot B — `PUBLISHED 2026-12-13` — Strong — C50
+
+Set to `PUBLISHED` on 2026-12-13 as part of the Round 2 Day 14 batch, under the owner’s standing daily instruction to merge and publish. §5.2 claim applied. The published count is 183.
+
+Note added 2026-12-13: neither the municipal bulky-waste guide nor the Waste Segregation Guide (checked 2026-12-13) names a chaise longue; the Waste Segregation Guide directs furniture and white goods to the bulky-waste programme. The article does not say a chaise qualifies for that service and states no rule on dismantling a particular chaise. Capability statements are limited to what the furniture-removal page says. An armchair, an L-shaped sofa, a sofa bed and a straight sofa that will not pass a door stay with their own notes.
 
 - **ID:** C50
 - **Primary keyword:** chaise longue removal dubai
