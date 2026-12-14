@@ -477,6 +477,30 @@ export const fileImages = {
 /** Newest first. */
 export const filePosts = [
   {
+    slug: "community-hall-event-waste-dubai",
+    title: "Leftover waste after a community-hall booking",
+    excerpt: "Check the booking terms, set aside what the hall owns or hired, sort the rest into groups, count the bags and photograph the way out before you ask for a collection.",
+    publishedAt: "2026-12-14T18:00:05.000Z",
+    cover: "office-stripout-cover",
+    services: ["waste-removal"],
+    seoTitle: "Sort a hall’s leftover waste into groups before pickup",
+    seoDescription: "Leftover waste after a community-hall booking in Dubai: set aside hired items, sort the bags into groups, then ask for a collection.",
+    ogTitle: "The hall, the groups and the way out",
+    ogDescription: "Leftover waste after a community-hall booking."
+  },
+  {
+    slug: "patio-heater-removal-dubai",
+    title: "A patio heater, not a barbecue",
+    excerpt: "Name the kind of heater, keep any gas cylinder apart, measure the height and the base, walk the route to the gate with a tape and photograph it before you ask for a collection.",
+    publishedAt: "2026-12-14T18:00:00.000Z",
+    cover: "garden-furniture-disposal-dubai-cover",
+    services: ["junk-removal"],
+    seoTitle: "Measure the patio heater and the route before you book",
+    seoDescription: "Patio heater removal in Dubai: keep the gas cylinder apart, measure the height and base, walk the route, then ask for a photo quote.",
+    ogTitle: "The heater, the base and the way out",
+    ogDescription: "A patio heater, not a barbecue."
+  },
+  {
     slug: "chaise-longue-removal-dubai",
     title: "A chaise longue that will not turn the corner",
     excerpt: "Empty it, try the legs once, measure the length and the open end, walk the route with the tape and photograph the tightest turn before you ask for a collection.",

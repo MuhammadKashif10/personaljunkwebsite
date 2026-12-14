@@ -16,7 +16,7 @@ Cuttings, fronds, soil and pots are not this reel. A whole garden of those mater
 
 A trampoline is not a hose reel. That structure is the [trampoline note](/blog/trampoline-removal-dubai). Do not wind the hose around a leg and call the reel part of the frame.
 
-A barbecue, a smoker and a patio heater are not this reel. They are the [grill note](/blog/bbq-grill-disposal-dubai). A gas cylinder is not a hose. Do not coil a hose around a cylinder. Do not detach a cylinder because a reel was beside the grill. This page does not collect a cylinder, and it does not say where a cylinder goes.
+A barbecue, a smoker and a patio heater are not this reel. They are the [grill note](/blog/bbq-grill-disposal-dubai), and a patio heater that stands alone is the [patio-heater note](/blog/patio-heater-removal-dubai). A gas cylinder is not a hose. Do not coil a hose around a cylinder. Do not detach a cylinder because a reel was beside the grill. This page does not collect a cylinder, and it does not say where a cylinder goes.
 
 A water tank is not a hose reel. A hot tub is not a hose reel. An above-ground pool frame is not a hose reel. None of those is given a URL here. If one of them is in the garden, write the name you can see and leave it out of these steps. Do not drain a tank by calling it a hose. Do not saw a pool frame because a reel was leaning on it.
 
