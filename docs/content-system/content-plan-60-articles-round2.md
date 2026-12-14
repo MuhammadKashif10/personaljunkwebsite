@@ -667,7 +667,11 @@ Note added 2026-12-13: neither the municipal bulky-waste guide nor the Waste Seg
 
 ### Day 15 — Friday 11 December 2026
 
-#### Slot A — `PROPOSED — pending owner approval` — Strong — M37
+#### Slot A — `PUBLISHED 2026-12-14` — Strong — M37
+
+Set to `PUBLISHED` on 2026-12-14 as part of the Round 2 Day 15 batch, under the owner’s standing daily instruction to merge and publish. §5.2 claim applied. The published count is 185.
+
+Note added 2026-12-14: neither Dubai Municipality’s bulky-waste announcement nor its Waste Segregation Guide (checked 2026-12-14) names a patio heater. The guide lists LPG cylinders in its non-recyclable metal column and gives no instruction for returning or discarding one, so the article states no cylinder return rule, no supplier rule and no way of taking a cylinder off; it says only what the junk-removal, waste-removal and garden-waste pages already say (gas cylinders are not accepted, and a patio heater can join an approved outdoor load once every cylinder is detached and kept by the customer). It does not say a heater qualifies for the municipal service, and it invents no safety rule. The keywords.md mapping lists `patio heater disposal dubai` as a secondary of G23 (the BBQ guide); M37 owns the heater alone as a tall piece and its route and does not retarget the grill, the smoker or the fuel. A fire pit and a hot tub are not covered here.
 
 - **ID:** M37
 - **Primary keyword:** patio heater removal dubai
@@ -680,7 +684,11 @@ Note added 2026-12-13: neither the municipal bulky-waste guide nor the Waste Seg
 - **Internal links:** `/blog/dubai-municipality-bulky-waste` — anchor: “the bulky-waste guide”; `/blog/bbq-grill-disposal-dubai`
 - **Why this slot:** A freestanding patio heater. The published BBQ guide keeps the grill and the fuel. Not a hot tub and not a fire pit, which has its own slot.
 
-#### Slot B — `PROPOSED — pending owner approval` — Adequate — K27
+#### Slot B — `PUBLISHED 2026-12-14` — Adequate — K27
+
+Set to `PUBLISHED` on 2026-12-14 as part of the Round 2 Day 15 batch, under the owner’s standing daily instruction to merge and publish. §5.2 claim applied. The published count is 185.
+
+Note added 2026-12-14: the Waste Segregation Guide (checked 2026-12-14) names no community hall, function room, event or booking, and the article states no hall, community, event-organiser, deposit, fee, vehicle-access or penalty rule and no rule on who clears a hall. Hall terms are put to the reader as questions for whoever lets the room. It states only lines printed in the guide and what the waste-removal, garbage-removal and commercial junk-removal pages already say. K20 (exhibition-stand waste) stays blocked and is not covered, and a wedding-hall décor load stays with K31, which is not written.
 
 - **ID:** K27
 - **Primary keyword:** community hall event waste dubai
