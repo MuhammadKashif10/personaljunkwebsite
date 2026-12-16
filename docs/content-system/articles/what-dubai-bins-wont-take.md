@@ -122,7 +122,7 @@ If the containers are full or the wrong type for what you have, tell building ma
 
 ### Food waste
 
-Food scraps belong in general waste unless your building provides a separate organic container. The guide’s brown container for organic waste is marked for future implementation, so follow your building’s signage. Bag food waste securely so it does not leak or attract pests, and never put it in the recyclables container: the guide asks that food contamination be removed from recyclable boxes and packaging.
+Food scraps belong in general waste unless your building provides a separate organic container. The guide’s brown container for organic waste is marked for future implementation, so follow your building’s signage. Bag food waste securely so it does not leak or attract pests, and never put it in the recyclables container: the guide asks that food contamination be removed from recyclable boxes and packaging. A stack of used takeaway containers in a home kitchen, scraped, sorted by material and bagged by group, is the [takeaway-container note](/blog/takeaway-container-stack-dubai).
 
 ### Used cooking oil
 

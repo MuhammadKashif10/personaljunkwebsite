@@ -703,7 +703,11 @@ Note added 2026-12-14: the Waste Segregation Guide (checked 2026-12-14) names no
 
 ### Day 16 — Saturday 12 December 2026
 
-#### Slot A — `PROPOSED — pending owner approval` — Adequate — A51
+#### Slot A — `PUBLISHED 2026-12-16` — Adequate — A51
+
+Set to `PUBLISHED` on 2026-12-16 as part of the Round 2 Day 16 batch, under the owner’s standing daily instruction to merge and publish. §5.2 claim applied. The published count is 187.
+
+Note added 2026-12-16: neither Dubai Municipality’s bulky-waste announcement nor its Waste Segregation Guide (checked 2026-12-16) names a wheelbarrow or a garden tool. The guide lists “Tools and Equipment” in its recyclable metal column, and the article repeats that one line and adds nothing to it. It states no wheelbarrow- or tool-specific disposal, recyclability, scrap or eligibility rule, does not cover selling or valuing metal (scrap trade stays excluded), and does not say the barrow qualifies for the municipal service. A hose reel stays with its note, a whole garage with the garage-clearance guide, and landscaping waste with the villa-garden and landscaping-waste guides. The Day 16 run planned for 2026-12-15 produced nothing, so the pair was written on 2026-12-16.
 
 - **ID:** A51
 - **Primary keyword:** wheelbarrow removal dubai
@@ -716,7 +720,11 @@ Note added 2026-12-14: the Waste Segregation Guide (checked 2026-12-14) names no
 - **Internal links:** `/` — anchor: “a junk collection from the yard”; `/blog/garden-hose-reel-removal-dubai`; `/blog/garage-clearance-dubai`
 - **Why this slot:** A wheelbarrow and loose hand tools, not a hose reel, not a full garage clearance, and not landscaping waste.
 
-#### Slot B — `PROPOSED — pending owner approval` — Adequate — F34
+#### Slot B — `PUBLISHED 2026-12-16` — Adequate — F34
+
+Set to `PUBLISHED` on 2026-12-16 as part of the Round 2 Day 16 batch, under the owner’s standing daily instruction to merge and publish. §5.2 claim applied. The published count is 187.
+
+Note added 2026-12-16: the Waste Segregation Guide (checked 2026-12-16) lists contaminated and plastic-coated cardboard boxes such as take-away containers, plastic container lids and polystyrene cups and plates as non-recyclable, and lists trays and punnets including take-away trays as recyclable plastics. The article repeats only those lines and states no building, chute, penalty or recycling-outcome rule. Packing material stays with the packing-material guide, a chute party with F33 and a cafe’s closing pile with K23.
 
 - **ID:** F34
 - **Primary keyword:** takeaway container stack dubai

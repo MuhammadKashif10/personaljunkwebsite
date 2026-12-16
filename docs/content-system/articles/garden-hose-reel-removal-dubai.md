@@ -80,7 +80,7 @@ On a side path, a gate can close on the hose. If the hose is across the path, li
 
 In a bed or under a shrub, do not yank the hose out by the reel. If it slides by hand, slide it and write “slid out”. If a root or a stake holds it, write “held in the bed” and do not dig. This page does not dig.
 
-In a store or a garage, the room is not the reel. A packed store stays on the [storage-room guide](/blog/storage-room-clearance-dubai). A mixed garage stays on the [garage guide](/blog/garage-clearance-dubai). One reel you brought in from the tap is this note. Do not call it a tool. Do not hide it behind a tin of paint. Paint and a bottle you cannot name stay out of this note. This page does not say where a tin goes.
+In a store or a garage, the room is not the reel. A packed store stays on the [storage-room guide](/blog/storage-room-clearance-dubai). A mixed garage stays on the [garage guide](/blog/garage-clearance-dubai). One reel you brought in from the tap is this note. A wheelbarrow with a pile of rusted hand tools beside it is not this reel either. The [wheelbarrow note](/blog/wheelbarrow-removal-dubai) empties the tray, names the kind of barrow and sorts the tools. Do not call it a tool. Do not hide it behind a tin of paint. Paint and a bottle you cannot name stay out of this note. This page does not say where a tin goes.
 
 Beside a pile of chairs, the chairs stay on the garden-furniture guide. Do not put the reel on a lounger and call it furniture.
 
