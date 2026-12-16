@@ -477,6 +477,30 @@ export const fileImages = {
 /** Newest first. */
 export const filePosts = [
   {
+    slug: "takeaway-container-stack-dubai",
+    title: "A takeaway-container stack in the kitchen",
+    excerpt: "Scrape the food out, sort the stack by material, bag and count each group, keep wet bags apart and photograph the way out before you ask for a pickup.",
+    publishedAt: "2026-12-16T18:00:05.000Z",
+    cover: "weekend-junk-removal-cover",
+    services: ["junk-removal"],
+    seoTitle: "Sort a kitchen stack of takeaway containers before pickup",
+    seoDescription: "A takeaway-container stack in a Dubai kitchen: scrape the food out, sort by material, bag and count each group, then ask for a rubbish pickup.",
+    ogTitle: "The stack, the groups and the way out",
+    ogDescription: "A takeaway-container stack in the kitchen."
+  },
+  {
+    slug: "wheelbarrow-removal-dubai",
+    title: "A wheelbarrow and a rusted tool pile",
+    excerpt: "Empty the tray, name the kind of barrow, sort the rusted tools into groups, keep chemicals and batteries out, and measure the route out of the yard.",
+    publishedAt: "2026-12-16T18:00:00.000Z",
+    cover: "garage-clearance-dubai-cover",
+    services: ["junk-removal"],
+    seoTitle: "Empty the wheelbarrow and sort the rusted tools first",
+    seoDescription: "Wheelbarrow removal in Dubai: empty the tray, name the kind of barrow, sort the rusted tools, keep chemicals out, measure the route and ask for a photo quote.",
+    ogTitle: "The barrow, the tools and the way out",
+    ogDescription: "A wheelbarrow and a rusted tool pile."
+  },
+  {
     slug: "community-hall-event-waste-dubai",
     title: "Leftover waste after a community-hall booking",
     excerpt: "Check the booking terms, set aside what the hall owns or hired, sort the rest into groups, count the bags and photograph the way out before you ask for a collection.",
