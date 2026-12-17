@@ -20,7 +20,7 @@ A divan is a fabric-covered box base, often supplied in two halves for larger si
 
 ### Ottoman and storage beds
 
-An ottoman bed has a platform that lifts to reveal storage, usually supported by gas-lift struts on each side. Those struts hold the platform under pressure. Do not cut, puncture or force a strut free, and do not try to release one if you do not know how it is fitted. Empty the storage space, close the platform and tell the collector that the bed has lifting struts. A storage bed is also heavier than it looks, and the hinged platform must be kept under control when the frame is turned.
+An ottoman bed has a platform that lifts to reveal storage, usually supported by gas-lift struts on each side. Those struts hold the platform under pressure. Do not cut, puncture or force a strut free, and do not try to release one if you do not know how it is fitted. Empty the storage space, close the platform and tell the collector that the bed has lifting struts. A storage bed is also heavier than it looks, and the hinged platform must be kept under control when the frame is turned. A storage ottoman that stands at the end of a bed is not an ottoman bed. The [storage-ottoman note](/blog/storage-ottoman-removal-dubai) is that one box, its lid and its struts.
 
 ### Adjustable and powered bases
 

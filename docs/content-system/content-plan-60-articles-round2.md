@@ -739,7 +739,11 @@ Note added 2026-12-16: the Waste Segregation Guide (checked 2026-12-16) lists co
 
 ### Day 17 — Sunday 13 December 2026
 
-#### Slot A — `PROPOSED — pending owner approval` — Adequate — C51
+#### Slot A — `PUBLISHED 2026-12-17` — Adequate — C51
+
+Set to `PUBLISHED` on 2026-12-17 as part of the Round 2 Day 17 batch, under the owner’s standing daily instruction to merge and publish. §5.2 claim applied. The published count is 189.
+
+Note added 2026-12-17: the Waste Segregation Guide (checked 2026-12-17) says furniture and white goods can be managed through the bulky-waste programme and names no ottoman, so the article states no ottoman-specific eligibility rule. An ottoman bed stays with the bed-frame guide, a whole bedroom with the bedroom-furniture guide, and a hallway storage bench with C49. A coffee table and a chest of drawers stay `DO NOT WRITE` and are not covered. The plan dated Day 17 as Sunday 13 December 2026; the articles are dated 2026-12-17, the day they were written.
 
 - **ID:** C51
 - **Primary keyword:** storage ottoman removal dubai
@@ -752,7 +756,11 @@ Note added 2026-12-16: the Waste Segregation Guide (checked 2026-12-16) lists co
 - **Internal links:** `/services/furniture-removal` — anchor: “furniture removal for the ottoman”; `/blog/bed-frame-disposal-dubai`; `/blog/bedroom-furniture-removal-dubai`
 - **Why this slot:** A storage ottoman at the end of a bed, not a coffee table (DO NOT WRITE), not a chest of drawers, and not a whole bedroom set.
 
-#### Slot B — `PROPOSED — pending owner approval` — Strong — M38
+#### Slot B — `PUBLISHED 2026-12-17` — Strong — M38
+
+Set to `PUBLISHED` on 2026-12-17 as part of the Round 2 Day 17 batch, under the owner’s standing daily instruction to merge and publish. §5.2 claim applied. The published count is 189.
+
+Note added 2026-12-17: neither Dubai Municipality’s bulky-waste announcement nor its Waste Segregation Guide (checked 2026-12-17) names a basketball hoop, and the article states no hoop-specific disposal, recyclability or eligibility rule. The plan says the base water or sand is emptied by the owner before collection, and the article says so. Neither municipal source gives a rule on where base water or sand may go, so the article gives none beyond draining water away from the building and the route, and points to whoever looks after the property. The trampoline guide keeps the trampoline and its hoop accessory, and a children’s slide stays with M39, which is not written.
 
 - **ID:** M38
 - **Primary keyword:** portable basketball hoop removal dubai
