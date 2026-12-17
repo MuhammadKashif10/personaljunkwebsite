@@ -477,6 +477,30 @@ export const fileImages = {
 /** Newest first. */
 export const filePosts = [
   {
+    slug: "portable-basketball-hoop-removal-dubai",
+    title: "A portable basketball hoop",
+    excerpt: "Lower the hoop, empty the base of water or sand yourself, check for a fixing to the ground or a wall, measure the height and the base, and walk the route out.",
+    publishedAt: "2026-12-17T18:00:05.000Z",
+    cover: "garden-furniture-disposal-dubai-cover",
+    services: ["junk-removal"],
+    seoTitle: "Lower the hoop and empty the base before you book",
+    seoDescription: "Portable basketball hoop removal in Dubai: lower the hoop, empty the base yourself, check for fixings, measure the height and base, then ask for a quote.",
+    ogTitle: "The hoop, the base and the way out",
+    ogDescription: "A portable basketball hoop."
+  },
+  {
+    slug: "storage-ottoman-removal-dubai",
+    title: "A storage ottoman at the end of a bed",
+    excerpt: "Empty the ottoman, check the lid, the hinge and any struts, measure the box with the lid closed, and walk the route out with a tape before you ask for a quote.",
+    publishedAt: "2026-12-17T18:00:00.000Z",
+    cover: "wardrobe-removal-cover",
+    services: ["furniture-removal"],
+    seoTitle: "Empty the storage ottoman and check the lid before booking",
+    seoDescription: "Storage ottoman removal in Dubai: empty the box, check the lid, hinge and struts, measure it closed, walk the route out, then ask for a photo quote.",
+    ogTitle: "The ottoman, the lid and the way out",
+    ogDescription: "A storage ottoman at the end of a bed."
+  },
+  {
     slug: "takeaway-container-stack-dubai",
     title: "A takeaway-container stack in the kitchen",
     excerpt: "Scrape the food out, sort the stack by material, bag and count each group, keep wet bags apart and photograph the way out before you ask for a pickup.",
