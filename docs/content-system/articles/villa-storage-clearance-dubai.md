@@ -86,7 +86,7 @@ If dismantling is needed, decide whether the item is being preserved for reuse o
 
 Garages may combine household belongings, vehicle products, tools, timber, metal, tyres and electrical items. Outdoor boxes may contain cushions alongside garden chemicals or wet material. Do not send an entire box into one waste stream because of where it was stored.
 
-Use the [garage clearance guide](/blog/garage-clearance-dubai) when the garage itself is the main project. For a villa-wide job, keep its mixed materials visible as one controlled zone within the larger inventory.
+Use the [garage clearance guide](/blog/garage-clearance-dubai) when the garage itself is the main project. A kayak or paddleboard kept against a store wall, when it is the only piece leaving, is not a villa-storage clearance. The [kayak note](/blog/kayak-removal-dubai) empties it, checks the brackets and measures its length against the route out. For a villa-wide job, keep its mixed materials visible as one controlled zone within the larger inventory.
 
 ## Build a clear staging area
 

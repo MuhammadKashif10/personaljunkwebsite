@@ -775,7 +775,11 @@ Note added 2026-12-17: neither Dubai Municipality’s bulky-waste announcement n
 
 ### Day 18 — Monday 14 December 2026
 
-#### Slot A — `PROPOSED — pending owner approval` — Adequate — K28
+#### Slot A — `PUBLISHED 2026-12-18` — Adequate — K28
+
+Set to `PUBLISHED` on 2026-12-18 as part of the Round 2 Day 18 batch, under the owner’s standing daily instruction to merge and publish. §5.2 claim applied. The published count is 191.
+
+Note added 2026-12-18: the Waste Segregation Guide (checked 2026-12-18) lists all plastic bags and shrink wrap among recyclable plastic films and names no hanger, garment bag or dry-cleaner, so the article repeats the plastic-bag line and states no hanger-specific container or recyclability rule. Scope is narrowed to hangers and film: clothes and textiles stay `DO NOT WRITE`, and the article only says garments are taken off and quotes the guide’s clothing line once. A whole shop clearance stays with the shop-clearance guide, a fit-out with the retail fit-out guide, and back-room cartons with the shop-carton note. The plan dated Day 18 as Monday 14 December 2026; the articles are dated 2026-12-18, the day they were written.
 
 - **ID:** K28
 - **Primary keyword:** dry cleaner hangers and film waste dubai
@@ -788,7 +792,11 @@ Note added 2026-12-17: neither Dubai Municipality’s bulky-waste announcement n
 - **Internal links:** `/services/waste-removal` — anchor: “a waste collection for the leftover hangers”; `/blog/shop-clearance-dubai`
 - **Why this slot:** Hangers and film from a dry-cleaner, not a shop-fit clearance and not a clothes or textiles article (clothes stay DO NOT WRITE).
 
-#### Slot B — `PROPOSED — pending owner approval` — Strong — A52
+#### Slot B — `PUBLISHED 2026-12-18` — Strong — A52
+
+Set to `PUBLISHED` on 2026-12-18 as part of the Round 2 Day 18 batch, under the owner’s standing daily instruction to merge and publish. §5.2 claim applied. The published count is 191.
+
+Note added 2026-12-18: neither Dubai Municipality’s bulky-waste announcement nor its Waste Segregation Guide (checked 2026-12-18) names a kayak or a paddleboard, and the article states no kayak-specific disposal or eligibility rule. Scope is narrowed to one kayak or paddleboard stored against a wall or in a villa store: a full villa-storage clearance stays with the villa-storage guide, a garage clearance with the garage guide, and a boat, a jet ski or a marina-berth job is not covered.
 
 - **ID:** A52
 - **Primary keyword:** kayak removal dubai

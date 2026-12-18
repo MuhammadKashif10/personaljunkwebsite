@@ -477,6 +477,30 @@ export const fileImages = {
 /** Newest first. */
 export const filePosts = [
   {
+    slug: "kayak-removal-dubai",
+    title: "A kayak against a villa wall",
+    excerpt: "Empty the kayak or paddleboard, take off the loose parts, check the brackets and straps, measure its length, and walk the route out with a tape before you ask for a quote.",
+    publishedAt: "2026-12-18T18:00:05.000Z",
+    cover: "garage-clearance-dubai-cover",
+    services: ["junk-removal"],
+    seoTitle: "Empty the kayak and measure its length before booking",
+    seoDescription: "Kayak removal in Dubai: empty a kayak or paddleboard stored against a villa wall, check the brackets, measure its length, walk the route out, then ask for a quote.",
+    ogTitle: "The kayak, the wall and the way out",
+    ogDescription: "A kayak against a villa wall."
+  },
+  {
+    slug: "dry-cleaner-hangers-film-dubai",
+    title: "Dry-cleaner hangers and film",
+    excerpt: "Take the garments off, sort the hangers by material, gather the film and garment bags, count each group, and photograph the way out of the shop before you ask for a quote.",
+    publishedAt: "2026-12-18T18:00:00.000Z",
+    cover: "warehouse-clearance-cover",
+    services: ["waste-removal"],
+    seoTitle: "Sort the hangers and bag the film before you book",
+    seoDescription: "Dry-cleaner hangers and film waste in Dubai: take the garments off, sort and bundle the hangers, bag the film, count each group, then ask for a waste collection.",
+    ogTitle: "The hangers, the film and the way out",
+    ogDescription: "Dry-cleaner hangers and film."
+  },
+  {
     slug: "portable-basketball-hoop-removal-dubai",
     title: "A portable basketball hoop",
     excerpt: "Lower the hoop, empty the base of water or sand yourself, check for a fixing to the ground or a wall, measure the height and the base, and walk the route out.",
