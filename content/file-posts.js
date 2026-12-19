@@ -477,6 +477,30 @@ export const fileImages = {
 /** Newest first. */
 export const filePosts = [
   {
+    slug: "toy-chest-removal-dubai",
+    title: "A toy chest after the children have grown",
+    excerpt: "Empty the toy chest, check the lid, the hinge and any struts or stays, measure it with the lid closed, and walk the route out with a tape before you ask for a quote.",
+    publishedAt: "2026-12-19T18:00:05.000Z",
+    cover: "wardrobe-removal-cover",
+    services: ["furniture-removal"],
+    seoTitle: "Empty the toy chest and check the lid before booking",
+    seoDescription: "Toy chest removal in Dubai: empty the chest after the children have grown, check the lid, hinge and struts, measure it closed, then ask for a photo quote.",
+    ogTitle: "The toy chest, the lid and the way out",
+    ogDescription: "A toy chest after the children have grown."
+  },
+  {
+    slug: "gift-wrapping-waste-dubai",
+    title: "Wrapping paper and gift packaging after a celebration",
+    excerpt: "Gather the wrapping, take out anything that is not packaging, split it into groups, flatten the boxes, bag and count each group, and photograph the pile before you ask for a pickup.",
+    publishedAt: "2026-12-19T18:00:00.000Z",
+    cover: "weekend-junk-removal-cover",
+    services: ["junk-removal"],
+    seoTitle: "Sort the wrapping paper and gift bags before pickup",
+    seoDescription: "Gift wrapping waste in Dubai: gather the wrapping and gift packaging after a celebration, split it into groups, bag and count each group, then ask for a pickup.",
+    ogTitle: "The wrapping, the groups and the bags",
+    ogDescription: "Wrapping paper and gift packaging after a celebration."
+  },
+  {
     slug: "kayak-removal-dubai",
     title: "A kayak against a villa wall",
     excerpt: "Empty the kayak or paddleboard, take off the loose parts, check the brackets and straps, measure its length, and walk the route out with a tape before you ask for a quote.",

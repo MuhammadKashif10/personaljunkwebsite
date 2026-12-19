@@ -811,7 +811,11 @@ Note added 2026-12-18: neither Dubai Municipality’s bulky-waste announcement n
 
 ### Day 19 — Tuesday 15 December 2026
 
-#### Slot A — `PROPOSED — pending owner approval` — Adequate — F35
+#### Slot A — `PUBLISHED 2026-12-19` — Adequate — F35
+
+Set to `PUBLISHED` on 2026-12-19 as part of the Round 2 Day 19 batch, under the owner’s standing daily instruction to merge and publish. §5.2 claim applied. The published count is 193.
+
+Note added 2026-12-19: the Waste Segregation Guide (checked 2026-12-19) lists gift wrap laminated with plastic film or embellished with metallics, glitter or velvet, and tissue paper, among non-recyclable paper, and does not name plain wrapping paper as a separate line, so the article repeats the guide’s lines and does not say plain wrapping paper is recyclable. Scope is narrowed to gift wrap and gift packaging after a celebration: move and delivery packing material stays with the packing-material guide, a seasonal whole-home clear-out stays with the seasonal clear-out guide, and party rubbish that will not go down the chute stays with F33, which has a short passage on gift wrap. The plan dated Day 19 as Tuesday 15 December 2026; the articles are dated 2026-12-19, the day they were written.
 
 - **ID:** F35
 - **Primary keyword:** gift wrapping waste dubai
@@ -824,7 +828,11 @@ Note added 2026-12-18: neither Dubai Municipality’s bulky-waste announcement n
 - **Internal links:** `/services/junk-removal` — anchor: “a rubbish and cardboard pickup”; `/blog/packing-material-disposal-dubai`; `/blog/seasonal-clear-out-dubai`
 - **Why this slot:** Gift wrap and packaging after a celebration, not move or delivery packing material and not a seasonal whole-home clear-out.
 
-#### Slot B — `PROPOSED — pending owner approval` — Adequate — C52
+#### Slot B — `PUBLISHED 2026-12-19` — Adequate — C52
+
+Set to `PUBLISHED` on 2026-12-19 as part of the Round 2 Day 19 batch, under the owner’s standing daily instruction to merge and publish. §5.2 claim applied. The published count is 193.
+
+Note added 2026-12-19: the Waste Segregation Guide (checked 2026-12-19) says furniture and white goods can be managed through the bulky-waste programme and names no toy chest, so the article states no toy-chest-specific eligibility rule. Scope is narrowed to one toy chest: a chest of drawers stays `DO NOT WRITE`, a whole children’s room stays with the children’s-room clearance guide, and toys are treated only as the contents of the chest.
 
 - **ID:** C52
 - **Primary keyword:** toy chest removal dubai

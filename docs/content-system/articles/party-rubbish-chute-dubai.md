@@ -55,7 +55,7 @@ Keep wet bags apart from the dry ones. If they sit together, the wet one soaks t
 
 Decorations are light, which makes them easy to leave out of the count. Say what they are. Latex and foil balloons, a banner on a string, tape, ribbon and streamers all belong on the list as one line: “decorations, one bag”.
 
-Wrapping paper is worth a note. The guide lists wallpaper and decoration paper such as gift wrap laminated with plastic film or embellished with glitter or metallics among the paper that is not recyclable. If your wrap is plain, it is a different line from glittered wrap. If you are not sure, say “gift wrap, some glittered”.
+Wrapping paper is worth a note. The guide lists wallpaper and decoration paper such as gift wrap laminated with plastic film or embellished with glitter or metallics among the paper that is not recyclable. If your wrap is plain, it is a different line from glittered wrap. If you are not sure, say “gift wrap, some glittered”. When the wrapping and gift packaging are the pile, rather than the party’s bottles, cups and food, the [gift-wrapping note](/blog/gift-wrapping-waste-dubai) gathers it, splits it into groups and counts the bags.
 
 Helium canisters are the one decoration that is not light. Dubai Municipality’s guide lists helium cylinders among the non-recyclable metal items, and the bins guide says a pressurised cylinder should never go in a household bin or a compacting truck. The [junk-removal page](/services/junk-removal) lists gas cylinders among the things the crew does not accept. A party canister is a cylinder. Keep it out of every bag, stand it upright somewhere safe, and ask the supplier or an approved specialist company what to do, as the bins guide suggests. If it is hired, the hire is the place to start.
 
