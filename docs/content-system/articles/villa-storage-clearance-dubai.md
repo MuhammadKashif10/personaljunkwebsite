@@ -1,6 +1,6 @@
 A villa storage clearance works best as a property-wide inventory, not a rush through one crowded room. List every store, cupboard, loft, garage shelf and outdoor box; confirm who owns the contents; isolate personal and specialist items; and clear one zone at a time without blocking the route through the home.
 
-The aim is to make decisions before the lifting starts. A removal crew should receive an approved, visible load. It should not have to decide whether a sealed family box, landlord item, work file or maintenance product is unwanted.
+The aim is to make decisions before the lifting starts. A removal crew should receive an approved, visible load. It should not have to decide whether a sealed family box, landlord item, work file or maintenance product is unwanted. The waste left when a rented self-storage unit is emptied is not a villa store. The [self-storage unit note](/blog/self-storage-unit-waste-dubai) confirms the rental, sorts what is left into groups and checks the facility’s access.
 
 ## Map every storage area in the villa
 

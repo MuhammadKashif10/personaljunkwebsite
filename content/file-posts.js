@@ -477,6 +477,30 @@ export const fileImages = {
 /** Newest first. */
 export const filePosts = [
   {
+    slug: "self-storage-unit-waste-dubai",
+    title: "Waste left when a self-storage unit is emptied",
+    excerpt: "Confirm the unit and the rental, take out what is kept and what belongs to others, sort what is left into groups, keep hazardous items out, count each group, and photograph the route to the loading area.",
+    publishedAt: "2026-12-20T18:00:05.000Z",
+    cover: "warehouse-clearance-cover",
+    services: ["waste-removal"],
+    seoTitle: "Sort what is left in the storage unit before you book",
+    seoDescription: "Self-storage unit waste collection in Dubai: confirm the rental, take out what is kept, sort the waste into groups, keep chemicals out, count each group, then ask for a collection.",
+    ogTitle: "The unit, the groups and the way out",
+    ogDescription: "Waste left when a self-storage unit is emptied."
+  },
+  {
+    slug: "kids-plastic-slide-removal-dubai",
+    title: "A children’s plastic slide",
+    excerpt: "Clear the slide, see whether it comes apart, check for pegs or a fixing, measure its length, width and height, and walk the route out with a tape before you ask for a quote.",
+    publishedAt: "2026-12-20T18:00:00.000Z",
+    cover: "garden-furniture-disposal-dubai-cover",
+    services: ["junk-removal"],
+    seoTitle: "Check whether the plastic slide comes apart before booking",
+    seoDescription: "Kids plastic slide removal in Dubai: clear the slide, see whether it comes apart, check for fixings, measure it, walk the route out, then ask for a quote.",
+    ogTitle: "The slide, the parts and the way out",
+    ogDescription: "A children’s plastic slide."
+  },
+  {
     slug: "toy-chest-removal-dubai",
     title: "A toy chest after the children have grown",
     excerpt: "Empty the toy chest, check the lid, the hinge and any struts or stays, measure it with the lid closed, and walk the route out with a tape before you ask for a quote.",
