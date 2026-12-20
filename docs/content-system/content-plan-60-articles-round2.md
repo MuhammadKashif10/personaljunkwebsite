@@ -847,7 +847,11 @@ Note added 2026-12-19: the Waste Segregation Guide (checked 2026-12-19) says fur
 
 ### Day 20 — Wednesday 16 December 2026
 
-#### Slot A — `PROPOSED — pending owner approval` — Adequate — M39
+#### Slot A — `PUBLISHED 2026-12-20` — Adequate — M39
+
+Set to `PUBLISHED` on 2026-12-20 as part of the Round 2 Day 20 batch, under the owner’s standing daily instruction to merge and publish. §5.2 claim applied. The published count is 195.
+
+Note added 2026-12-20: neither Dubai Municipality’s bulky-waste announcement nor its Waste Segregation Guide (checked 2026-12-20) names a slide, and the article states no slide-specific disposal or eligibility rule. Scope is narrowed to one plastic slide: the trampoline guide keeps the trampoline, the playhouse note keeps the plastic playhouse, and above-ground pool frames stay blocked. The playhouse note had said a slide is not given a URL; that sentence now links the slide note. The plan dated Day 20 as Wednesday 16 December 2026; the articles are dated 2026-12-20, the day they were written.
 
 - **ID:** M39
 - **Primary keyword:** kids plastic slide removal dubai
@@ -860,7 +864,11 @@ Note added 2026-12-19: the Waste Segregation Guide (checked 2026-12-19) says fur
 - **Internal links:** `/blog/dubai-municipality-bulky-waste` — anchor: “the bulky-waste guide”; `/blog/trampoline-removal-dubai`; `/blog/plastic-playhouse-removal-dubai` (once live)
 - **Why this slot:** A plastic slide, not a trampoline and not the playhouse in M32. Above-ground pool frames stay blocked.
 
-#### Slot B — `PROPOSED — pending owner approval` — Strong — K29
+#### Slot B — `PUBLISHED 2026-12-20` — Strong — K29
+
+Set to `PUBLISHED` on 2026-12-20 as part of the Round 2 Day 20 batch, under the owner’s standing daily instruction to merge and publish. §5.2 claim applied. The published count is 195.
+
+Note added 2026-12-20: the Waste Segregation Guide (checked 2026-12-20) names no self-storage unit, and the article states no facility, storage or municipal rule. Scope is narrowed to the waste left in a rented self-storage unit: a household store-room clearance stays with the storage-room clearance guide, a villa’s stores stay with the villa-storage guide, and a business warehouse stays with the estate and warehouse clearance page.
 
 - **ID:** K29
 - **Primary keyword:** self storage unit waste collection dubai
