@@ -56,6 +56,8 @@ In residential high-rises, the physical challenge lies in horizontal corridor tr
 
 In gated villa communities such as Arabian Ranches, The Springs, The Meadows, Damac Hills and Jumeirah Golf Estates, vertical transit is eliminated, but vehicular perimeter security is heightened. Security personnel at community entry gates scan visitor IDs and verify digital entry passes before lifting the boom barrier. Furthermore, community master rules strictly forbid commercial vehicles from parking on residential pavements, landscaped verges or blocking neighbouring driveways. The clearance vehicle must fit entirely within your private driveway or park in designated visitor bays without obstructing community traffic flow.
 
+If the job is the bagged rubbish left once a weekend of guests has gone, rather than furniture or a clear-out, the [guest-weekend note](/blog/villa-guest-weekend-rubbish-dubai) sorts and counts the bags and keeps the guests’ belongings out of them before you book.
+
 ## Preparing your home before the weekend crew arrives
 
 To make the most of your booked weekend time slot, prepare the property thoroughly before the team knocks on your door. When a team arrives to find items unsorted, personal documents mixed with rubbish and access routes blocked, the job duration triples.

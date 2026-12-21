@@ -883,7 +883,11 @@ Note added 2026-12-20: the Waste Segregation Guide (checked 2026-12-20) names no
 
 ### Day 21 — Thursday 17 December 2026
 
-#### Slot A — `PROPOSED — pending owner approval` — Adequate — A53
+#### Slot A — `PUBLISHED 2026-12-21` — Adequate — A53
+
+Set to `PUBLISHED` on 2026-12-21 as part of the Round 2 Day 21 batch, under the owner’s instruction to pull and push to main. §5.2 claim applied. The published count is 197.
+
+Note added 2026-12-21: Dubai Municipality’s Waste Segregation Guide (checked 2026-12-21) names no golf bag, golf clubs or golf trolley. It lists tools and equipment among recyclable metals, and the article does not say clubs count as tools and equipment. The article states no golf-specific disposal or eligibility rule, and it names no buying, selling, valuation or donation route. Scope is narrowed to one golf bag with or without its clubs. The suitcases note keeps suitcases, the punching-bag note keeps a punching bag, the bicycle note keeps a bicycle, and a general sports-equipment clear-out, a commercial gym and a powered golf buggy are not covered. The plan dated Day 21 as Thursday 17 December 2026; the articles are dated 2026-12-21, the day they were written.
 
 - **ID:** A53
 - **Primary keyword:** golf bag removal dubai
@@ -896,7 +900,11 @@ Note added 2026-12-20: the Waste Segregation Guide (checked 2026-12-20) names no
 - **Internal links:** `/` — anchor: “add it to a junk collection”; `/blog/suitcases-after-a-trip-dubai`
 - **Why this slot:** A golf bag and clubs, not a suitcase set after a trip and not a general sports-equipment or commercial-gym article.
 
-#### Slot B — `PROPOSED — pending owner approval` — Adequate — F36
+#### Slot B — `PUBLISHED 2026-12-21` — Adequate — F36
+
+Set to `PUBLISHED` on 2026-12-21 as part of the Round 2 Day 21 batch, under the owner’s instruction to pull and push to main. §5.2 claim applied. The published count is 197.
+
+Note added 2026-12-21: the Waste Segregation Guide (checked 2026-12-21) names villas among the residential premises it applies to, and sets the three-bin and two-bag minimums. It names no guest weekend. The article repeats the guide’s lines for each group and states no community bin schedule, collection time or community rule. Scope is narrowed to a villa guest weekend’s bagged rubbish. The weekend junk-removal guide keeps weekend booking and access, F33 keeps party rubbish at a chute, F30 keeps caterer cartons and F35 keeps gift wrap. Barbecue trash bags are left to F40.
 
 - **ID:** F36
 - **Primary keyword:** villa guest weekend rubbish dubai

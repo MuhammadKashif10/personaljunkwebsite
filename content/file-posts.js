@@ -477,6 +477,30 @@ export const fileImages = {
 /** Newest first. */
 export const filePosts = [
   {
+    slug: "villa-guest-weekend-rubbish-dubai",
+    title: "Bagged rubbish after a villa guest weekend",
+    excerpt: "Take out what the guests left behind, keep linen and borrowed things apart, sort the bags into groups, keep batteries, aerosols and canisters out, count each group, and keep the bags inside until they are collected.",
+    publishedAt: "2026-12-21T18:00:05.000Z",
+    cover: "gated-community-clearance-cover",
+    services: ["junk-removal"],
+    seoTitle: "Sort and count the bags after the guests leave the villa",
+    seoDescription: "Villa guest weekend rubbish in Dubai: hold what the guests left, keep linen apart, sort the bags into groups, keep canisters and batteries out, count them, then ask for a pickup.",
+    ogTitle: "The bags, the groups and the villa bins",
+    ogDescription: "Bagged rubbish after a villa guest weekend."
+  },
+  {
+    slug: "golf-bag-removal-dubai",
+    title: "A golf bag from a hall cupboard",
+    excerpt: "Empty every pocket, take out anything with a battery, decide which clubs are leaving, note any trolley or travel cover as its own line, measure the bag standing up, and check the route out of the cupboard.",
+    publishedAt: "2026-12-21T18:00:00.000Z",
+    cover: "article-storage-room-clearance-dubai-cover",
+    services: ["junk-removal"],
+    seoTitle: "Empty the golf bag and decide on the clubs before booking",
+    seoDescription: "Golf bag removal in Dubai: empty every pocket, take out batteries and electronics, decide which clubs are leaving, measure the bag, check the route out, then ask for a quote.",
+    ogTitle: "The bag, the clubs and the way out",
+    ogDescription: "A golf bag from a hall cupboard."
+  },
+  {
     slug: "self-storage-unit-waste-dubai",
     title: "Waste left when a self-storage unit is emptied",
     excerpt: "Confirm the unit and the rental, take out what is kept and what belongs to others, sort what is left into groups, keep hazardous items out, count each group, and photograph the route to the loading area.",

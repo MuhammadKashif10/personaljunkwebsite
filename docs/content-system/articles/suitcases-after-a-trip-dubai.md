@@ -1,6 +1,6 @@
 The item is a set of suitcases that will not be used again. Empty each one of papers and anything you still need, try the zip or the clasp it already has, and keep the set as its own line. That is the job. The rest of a move out of the home is not. A plastic pet carrier in a store is not. A pile of cartons from the unpack is not.
 
-This note is the cases. A departure, with the rooms, the dates and everything else that has to leave, is the [leaving checklist](/blog/leaving-dubai-clearance-checklist). A packed store, with shelves and a path to the door, is the [storage-room guide](/blog/storage-room-clearance-dubai). Cartons, film and foam from a move stay on the [guide to sorting packing material](/blog/packing-material-disposal-dubai). Come back here when the question is the cases you have decided not to travel with again, and what is still inside them.
+This note is the cases. A departure, with the rooms, the dates and everything else that has to leave, is the [leaving checklist](/blog/leaving-dubai-clearance-checklist). A packed store, with shelves and a path to the door, is the [storage-room guide](/blog/storage-room-clearance-dubai). Cartons, film and foam from a move stay on the [guide to sorting packing material](/blog/packing-material-disposal-dubai). A golf bag in its travel cover is not a suitcase either. The [golf-bag note](/blog/golf-bag-removal-dubai) keeps the bag, the clubs and the cover. Come back here when the question is the cases you have decided not to travel with again, and what is still inside them.
 
 ## Make sure it is a suitcase
 
