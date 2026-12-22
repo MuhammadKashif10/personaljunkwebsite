@@ -477,6 +477,30 @@ export const fileImages = {
 /** Newest first. */
 export const filePosts = [
   {
+    slug: "fire-pit-removal-dubai",
+    title: "A fire pit or chimenea",
+    excerpt: "Let it go cold, take out the fuel, ash and stones yourself, keep any gas cylinder or fuel bottle out, check whether it is fixed, and measure it against the route out.",
+    publishedAt: "2026-12-22T18:00:05.000Z",
+    cover: "garden-furniture-disposal-dubai-cover",
+    services: ["junk-removal"],
+    seoTitle: "Cold, empty and no cylinder: a fire pit before you book",
+    seoDescription: "Fire pit removal in Dubai: let it cool fully, take out ash, fuel and stones yourself, keep gas cylinders and fuel bottles out, check fixings and measure the route.",
+    ogTitle: "Cold, empty and on its own",
+    ogDescription: "A fire pit or chimenea."
+  },
+  {
+    slug: "kids-table-and-chairs-removal-dubai",
+    title: "A children’s table and chair set",
+    excerpt: "Count the chairs that are leaving, empty the storage, check whether the legs unscrew or the table folds, photograph the condition, and say it is a children’s set in the first line.",
+    publishedAt: "2026-12-22T18:00:00.000Z",
+    cover: "before-crew-arrives-cover",
+    services: ["furniture-removal"],
+    seoTitle: "Count the chairs and empty the storage before you book",
+    seoDescription: "Kids table and chairs removal in Dubai: count the chairs leaving, empty the storage, check whether the legs unscrew or the table folds, and photograph the set together.",
+    ogTitle: "The small table and its chairs",
+    ogDescription: "A children’s table and chair set."
+  },
+  {
     slug: "villa-guest-weekend-rubbish-dubai",
     title: "Bagged rubbish after a villa guest weekend",
     excerpt: "Take out what the guests left behind, keep linen and borrowed things apart, sort the bags into groups, keep batteries, aerosols and canisters out, count each group, and keep the bags inside until they are collected.",

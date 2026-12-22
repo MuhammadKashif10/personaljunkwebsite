@@ -919,7 +919,11 @@ Note added 2026-12-21: the Waste Segregation Guide (checked 2026-12-21) names vi
 
 ### Day 22 — Friday 18 December 2026
 
-#### Slot A — `PROPOSED — pending owner approval` — Adequate — C53
+#### Slot A — `PUBLISHED 2026-12-22` — Adequate — C53
+
+Set to `PUBLISHED` on 2026-12-22 as part of the Round 2 Day 22 batch, under the owner’s instruction to push to main. §5.2 claim applied. The published count is 199.
+
+Note added 2026-12-22: names no organisation that accepts a children’s set and keeps toys, battery items and other children’s furniture as their own lines.
 
 - **ID:** C53
 - **Primary keyword:** kids table and chairs removal dubai
@@ -932,7 +936,11 @@ Note added 2026-12-21: the Waste Segregation Guide (checked 2026-12-21) names vi
 - **Internal links:** `/services/furniture-removal` — anchor: “furniture removal for the set”; `/blog/dining-table-removal-dubai`; `/blog/dining-chairs-without-the-table-dubai`; `/blog/high-chair-removal-dubai`
 - **Why this slot:** A small children’s set, not a dining table, not dining chairs without the table, and not a high chair.
 
-#### Slot B — `PROPOSED — pending owner approval` — Adequate — M40
+#### Slot B — `PUBLISHED 2026-12-22` — Adequate — M40
+
+Set to `PUBLISHED` on 2026-12-22 as part of the Round 2 Day 22 batch, under the owner’s instruction to push to main. §5.2 claim applied. The published count is 199.
+
+Note added 2026-12-22: fuel, ash and gas cylinders are dealt with by the owner before collection, and the article states no ash, fuel, eligibility or staging rule. A built-in masonry fire pit is not covered.
 
 - **ID:** M40
 - **Primary keyword:** fire pit removal dubai
