@@ -471,11 +471,86 @@ export const fileImages = {
     width: 1920,
     height: 1080,
     alt: "A bright, modern Dubai apartment living room with an organized collection of a fabric sofa, stacked moving boxes, and an appliance staged safely beside an open interior doorway."
+  },
+  "damaged-parcel-waste-dubai-cover": {
+    src: "/images/articles/damaged-parcel-waste-dubai-cover.webp",
+    og: "/images/articles/damaged-parcel-waste-dubai-cover-1200x630.webp",
+    width: 1920,
+    height: 1080,
+    alt: "Flattened and open brown cardboard boxes, crumpled paper and tied clear bags of packaging staged inside yellow floor markings beside an open loading bay shutter."
+  },
+  "damaged-parcel-waste-dubai-body": {
+    src: "/images/articles/damaged-parcel-waste-dubai-body.webp",
+    width: 1536,
+    height: 1024,
+    alt: "A top-down plan of a courier bay showing intact parcels on shelving, bundled flattened cardboard and bagged packaging in a staging bay, an isolated containment tray set apart, and a clear lane to the loading shutter."
+  },
+  "table-tennis-table-removal-dubai-cover": {
+    src: "/images/articles/table-tennis-table-removal-dubai-cover.webp",
+    og: "/images/articles/table-tennis-table-removal-dubai-cover-1200x630.webp",
+    width: 1920,
+    height: 1080,
+    alt: "An unfolded blue table-tennis table without its net standing on metal legs and caster wheels in a bright tiled room beside an open doorway."
+  },
+  "table-tennis-table-removal-dubai-body": {
+    src: "/images/articles/table-tennis-table-removal-dubai-body.webp",
+    width: 1536,
+    height: 1024,
+    alt: "A top-down room and corridor plan showing a blue table-tennis table, measured doorway widths, and turning arrows along a right-angle hallway to the exit door."
+  },
+  "bagged-rubbish-chute-out-of-use-dubai-cover": {
+    src: "/images/articles/bagged-rubbish-chute-out-of-use-dubai-cover.webp",
+    og: "/images/articles/bagged-rubbish-chute-out-of-use-dubai-cover-1200x630.webp",
+    width: 1920,
+    height: 1080,
+    alt: "Five tied black and clear rubbish bags, one standing in a grey plastic tub, grouped indoors beside a closed wooden apartment front door with flattened cardboard."
+  },
+  "bagged-rubbish-chute-out-of-use-dubai-body": {
+    src: "/images/articles/bagged-rubbish-chute-out-of-use-dubai-body.webp",
+    width: 1536,
+    height: 1024,
+    alt: "A top-down apartment entryway plan showing two tied black bags in a tray, two clear bags beside bundled cardboard and a separate closed container kept indoors behind a closed door, with an empty corridor and lift lobby outside."
   }
 };
 
 /** Newest first. */
 export const filePosts = [
+  {
+    slug: "bagged-rubbish-chute-out-of-use-dubai",
+    title: "Bagged rubbish when the chute is out of use",
+    excerpt: "Ask management where bags go while the chute is closed, keep every sack inside your flat, separate wet bags from dry recyclables, keep canisters out, and count what has built up.",
+    publishedAt: "2026-12-23T10:00:10.000Z",
+    cover: "bagged-rubbish-chute-out-of-use-dubai-cover",
+    services: ["junk-removal"],
+    seoTitle: "Keep bags inside and sorted while the chute is out of use",
+    seoDescription: "Bagged rubbish when a Dubai chute is out of use: check the temporary bin-room rule, keep sacks indoors, double-bag wet waste, keep canisters out, and count each group.",
+    ogTitle: "When the waste chute is closed",
+    ogDescription: "Bagged rubbish when the chute is out of use."
+  },
+  {
+    slug: "table-tennis-table-removal-dubai",
+    title: "A table-tennis table that will not fold",
+    excerpt: "Take off the net, check why the halves will not close without forcing the hinge, separate the legs only where designed to, measure the largest rigid panel against every turn, and keep it indoors.",
+    publishedAt: "2026-12-23T10:00:05.000Z",
+    cover: "table-tennis-table-removal-dubai-cover",
+    services: ["junk-removal"],
+    seoTitle: "Measure one rigid half when a table-tennis table will not fold",
+    seoDescription: "Table-tennis table removal in Dubai: remove the net, do not force a seized hinge, check underside bolts, measure one rigid panel against doors and lifts, then request a quote.",
+    ogTitle: "The stuck hinge and the wide slab",
+    ogDescription: "A table-tennis table that will not fold."
+  },
+  {
+    slug: "damaged-parcel-waste-dubai",
+    title: "Damaged-parcel waste from a courier bay",
+    excerpt: "Release the parcels from open claims, strip labels and customer data, separate leaks and batteries, sort dry board from torn packaging, count each group, and photograph the bay route.",
+    publishedAt: "2026-12-23T10:00:00.000Z",
+    cover: "damaged-parcel-waste-dubai-cover",
+    services: ["waste-removal"],
+    seoTitle: "Release, strip labels and sort damaged parcels in a courier bay",
+    seoDescription: "Damaged-parcel waste collection in Dubai: release shipments from claims, remove waybills, isolate leaks and batteries, sort packaging streams, and note bay shutter access.",
+    ogTitle: "The staging bay, the streams and the shutter",
+    ogDescription: "Damaged-parcel waste from a courier bay."
+  },
   {
     slug: "fire-pit-removal-dubai",
     title: "A fire pit or chimenea",

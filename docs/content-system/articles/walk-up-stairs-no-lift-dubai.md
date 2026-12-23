@@ -40,7 +40,7 @@ A sofa that stops at the room door is a doorway problem before it is a stair pro
 
 ## Keep the stair clear until the carry starts
 
-Leave the load inside the flat until the crew is on site and the route is agreed. A sofa parked on a landing blocks neighbours and the way down if someone needs to leave. The service-lift guide says the same about a shared corridor: items stay in the unit unless management has told you to stage them outside. A walk-up has less space, not more.
+Leave the load inside the flat until the crew is on site and the route is agreed. A sofa parked on a landing blocks neighbours and the way down if someone needs to leave. The service-lift guide says the same about a shared corridor: items stay in the unit unless management has told you to stage them outside. A walk-up has less space, not more. Ordinary household rubbish sacks building up indoors because a waste chute is closed, rather than furniture waiting on a stair carry, follow the [closed-chute rubbish note](/blog/bagged-rubbish-chute-out-of-use-dubai).
 
 Move shoes, bicycles, a folded pram and loose boxes off the landings you will use, if they are yours to move. If they belong to a neighbour, do not shift them. Photograph them and say the turn is partly blocked by something you cannot clear. The provider can then say whether the job can be planned as shown.
 

@@ -18,7 +18,7 @@ Product boxes, as a decision about stock, are not this page’s job. The product
 
 Wet board is not this stack. If a leak, a spill or a drip has soaked the bottom layer, the wet-cardboard note is the separation. Pull the dry cartons off the wet ones before you use this page for the dry stack. Do not flatten wet sheets into the dry bundle.
 
-A warehouse being emptied is not a shop back room. A warehouse has aisles, retained stock and a loading shutter. That unit stays on its own guide. Do not call a shop stockroom a warehouse because the stack is tall.
+A warehouse being emptied is not a shop back room. A warehouse has aisles, retained stock and a loading shutter. That unit stays on its own guide. Do not call a shop stockroom a warehouse because the stack is tall. Damaged parcels and torn packaging building up in a courier bay are not a shop’s dry carton stack either; the [damaged-parcel bay note](/blog/damaged-parcel-waste-dubai) releases them from claims, strips customer labels and separates leaking goods.
 
 Office waste, a pallet of tiles, and a microwave in a pantry are not this stack. They are not given a URL from this page. If one of them is in the back room, name it as what it is and keep it out of the carton count.
 

@@ -955,7 +955,11 @@ Note added 2026-12-22: fuel, ash and gas cylinders are dealt with by the owner b
 
 ### Day 23 — Saturday 19 December 2026
 
-#### Slot A — `PROPOSED — pending owner approval` — Strong — K30
+#### Slot A — `PUBLISHED 2026-12-23` — Strong — K30
+
+Set to `PUBLISHED` on 2026-12-23 as part of the three-article batch (K30, A54, F37), under the owner’s instruction to write the next three articles with generated images and push to main. §5.2 claim applied. The published count is 202.
+
+Note added 2026-12-23: facts rest on Dubai Municipality’s Waste Segregation Guide as published across the site and on the waste-removal, junk-removal and commercial junk-removal pages. The guide names no courier bay, damaged parcel or shipping waybill, so the article states no carrier claim period, customs rule, data-retention rule or parcel-specific container rule. Original unbranded editorial cover, OG and body images were generated and visually inspected on 2026-12-23.
 
 - **ID:** K30
 - **Primary keyword:** damaged parcel waste collection dubai
@@ -968,7 +972,11 @@ Note added 2026-12-22: fuel, ash and gas cylinders are dealt with by the owner b
 - **Internal links:** `/services/waste-removal` — anchor: “waste collection from the bay”; `/services/junk-removal` — only if a sentence is about the cartons; `/blog/warehouse-clearance-dubai`
 - **Why this slot:** Damaged parcels and their packaging from a courier or last-mile bay, not a warehouse clearance and not household shipping cartons.
 
-#### Slot B — `PROPOSED — pending owner approval` — Strong — A54
+#### Slot B — `PUBLISHED 2026-12-23` — Strong — A54
+
+Set to `PUBLISHED` on 2026-12-23 as part of the three-article batch (K30, A54, F37), under the owner’s instruction to write the next three articles with generated images and push to main. §5.2 claim applied. The published count is 202.
+
+Note added 2026-12-23: neither Dubai Municipality’s bulky-waste announcement nor its Waste Segregation Guide names a table-tennis table, so no eligibility or staging rule is stated. A slate pool table or snooker table remains out of scope and blocked. Original unbranded editorial cover, OG and body images were generated and visually inspected on 2026-12-23.
 
 - **ID:** A54
 - **Primary keyword:** table tennis table removal dubai
@@ -983,7 +991,11 @@ Note added 2026-12-22: fuel, ash and gas cylinders are dealt with by the owner b
 
 ### Day 24 — Sunday 20 December 2026
 
-#### Slot A — `PROPOSED — pending owner approval` — Strong — F37
+#### Slot A — `PUBLISHED 2026-12-23` — Strong — F37
+
+Set to `PUBLISHED` on 2026-12-23 as part of the three-article batch (K30, A54, F37), under the owner’s instruction to write the next three articles with generated images and push to main. §5.2 claim applied. The published count is 202.
+
+Note added 2026-12-23: Dubai Municipality’s Waste Segregation Guide names residential buildings and sets the three-bin and two-bag minimums, and does not name a closed or out-of-use chute, so the article states no municipal chute rule, maintenance timetable or building penalty. Party overflow stays with F33, burst bags on a landing stay with F39, and walk-up furniture carries stay with the walk-up stairs note. Original unbranded editorial cover, OG and body images were generated and visually inspected on 2026-12-23.
 
 - **ID:** F37
 - **Primary keyword:** bagged rubbish when chute is out of use dubai
