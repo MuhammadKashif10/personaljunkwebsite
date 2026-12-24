@@ -510,11 +510,61 @@ export const fileImages = {
     width: 1536,
     height: 1024,
     alt: "A top-down apartment entryway plan showing two tied black bags in a tray, two clear bags beside bundled cardboard and a separate closed container kept indoors behind a closed door, with an empty corridor and lift lobby outside."
+  },
+  "folding-screen-removal-dubai-cover": {
+    src: "/images/articles/folding-screen-removal-dubai-cover.webp",
+    og: "/images/articles/folding-screen-removal-dubai-cover-1200x630.webp",
+    width: 1920,
+    height: 1080,
+    alt: "A tall three-panel wooden and woven cane folding room screen standing upright on pale tiles in a bright home interior beside an open doorway into a clear hallway."
+  },
+  "folding-screen-removal-dubai-body": {
+    src: "/images/articles/folding-screen-removal-dubai-body.webp",
+    width: 1536,
+    height: 1024,
+    alt: "A top-down residential floor plan showing a folded multi-panel screen inside a room, with measuring lines across the screen, doorway, right-angle corridor and lift opening."
+  },
+  "garden-statue-removal-dubai-cover": {
+    src: "/images/articles/garden-statue-removal-dubai-cover.webp",
+    og: "/images/articles/garden-statue-removal-dubai-cover-1200x630.webp",
+    width: 1920,
+    height: 1080,
+    alt: "A weathered pale stone decorative garden urn standing on a square stone plinth beside a trimmed hedge on villa courtyard paving, with a clear tiled path leading to a wooden side gate."
+  },
+  "garden-statue-removal-dubai-body": {
+    src: "/images/articles/garden-statue-removal-dubai-body.webp",
+    width: 1536,
+    height: 1024,
+    alt: "A top-down villa courtyard and side-passage plan showing a decorative garden ornament on a square plinth separated from potted plants, with measuring lines and route arrows through steps and garden gates."
   }
 };
 
 /** Newest first. */
 export const filePosts = [
+  {
+    slug: "garden-statue-removal-dubai",
+    title: "A garden statue that has to come off a plinth",
+    excerpt: "Check whether the statue lifts off its plinth or is mortared down, name its material, check for pipes or cables, measure the side gate and steps, and keep it inside your plot before booking.",
+    publishedAt: "2026-12-24T05:00:05.000Z",
+    cover: "garden-statue-removal-dubai-cover",
+    services: ["junk-removal"],
+    seoTitle: "Check the plinth joint before booking garden statue removal",
+    seoDescription: "Garden statue removal in Dubai: check whether it sits loose or is mortared to the plinth, identify stone or hollow resin, check pipes or wiring, and measure the garden route.",
+    ogTitle: "The ornament, the plinth and the gate",
+    ogDescription: "A garden statue that has to come off a plinth."
+  },
+  {
+    slug: "folding-screen-removal-dubai",
+    title: "A folding screen in a home, not an office",
+    excerpt: "Count the panels, check the hinges and glass or fabric inserts, test whether it folds flat without forcing a seized pin, measure the folded height against doorways and lifts, and keep it indoors.",
+    publishedAt: "2026-12-24T05:00:00.000Z",
+    cover: "folding-screen-removal-dubai-cover",
+    services: ["furniture-removal"],
+    seoTitle: "Count the panels and check the hinges on a home folding screen",
+    seoDescription: "Folding screen removal in Dubai: count the hinged panels, check glass or cane inserts, fold gently without forcing seized pins, and measure folded height against lifts and doors.",
+    ogTitle: "The hinged panels and the lift height",
+    ogDescription: "A folding screen in a home, not an office."
+  },
   {
     slug: "bagged-rubbish-chute-out-of-use-dubai",
     title: "Bagged rubbish when the chute is out of use",

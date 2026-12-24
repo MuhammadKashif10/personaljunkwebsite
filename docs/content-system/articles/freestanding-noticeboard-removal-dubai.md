@@ -14,7 +14,7 @@ A magazine file is not a noticeboard. A holder that keeps magazines or loose she
 
 A framed picture is not a noticeboard. One rigid frame, with the glazing still in it, is the [framed-picture note](/blog/oversized-framed-picture-removal-dubai). A print behind glass is that page. A cork face you can push a pin into is this page. Do not take the glass out of a frame to make it look like a board, and do not book a picture by calling it a notice.
 
-A glass partition, a fabric screen on a floor track, or a panel clamped between desks is not a noticeboard. A partition is not given a URL here. If you can see a track, a foot bolted to the slab, or a clamp that joins two screens, write “screen, not a board” and stop. Do not follow the steps below as if a glazed run were a cork face.
+A glass partition, a fabric screen on a floor track, or a panel clamped between desks is not a noticeboard. A partition is not given a URL here. If you can see a track, a foot bolted to the slab, or a clamp that joins two screens, write “screen, not a board” and stop. Do not follow the steps below as if a glazed run were a cork face. A freestanding household folding screen used to divide a room at home, rather than an office partition or a cork noticeboard, follows the [folding-screen note](/blog/folding-screen-removal-dubai).
 
 A filing cabinet is not a noticeboard. A cabinet has drawers and a carcass. It is not given a URL here. It stays with the office furniture guide, which already treats a cabinet as its own line. A notice taped to a drawer does not turn the cabinet into this page. Leave the cabinet on its own line.
 

@@ -1008,7 +1008,11 @@ Note added 2026-12-23: Dubai Municipality’s Waste Segregation Guide names resi
 - **Internal links:** `/services/junk-removal` — anchor: “trash pickup when the chute is out of use”; `/blog/party-rubbish-chute-dubai` (once live); `/blog/walk-up-stairs-no-lift-dubai`
 - **Why this slot:** Household bags left at the door because the chute is closed or blocked, not party overflow and not a walk-up furniture-access guide.
 
-#### Slot B — `PROPOSED — pending owner approval` — Strong — C54
+#### Slot B — `PUBLISHED 2026-12-24` — Strong — C54
+
+Set to `PUBLISHED` on 2026-12-24 as part of the two-article batch (C54, M41), under the owner’s instruction to write the next two articles with generated images and push to main. §5.2 claim applied. The published count is 204.
+
+Note added 2026-12-24: neither Dubai Municipality’s bulky-waste announcement nor its Waste Segregation Guide names a home folding screen, so no eligibility, staging or donation rule is stated. Commercial office partitions, desk screens and mannequins remain `DO NOT WRITE`, and freestanding noticeboards stay with C44. Original unbranded editorial cover, OG and body images were generated and visually inspected on 2026-12-24.
 
 - **ID:** C54
 - **Primary keyword:** folding screen removal dubai
@@ -1023,7 +1027,11 @@ Note added 2026-12-23: Dubai Municipality’s Waste Segregation Guide names resi
 
 ### Day 25 — Monday 21 December 2026
 
-#### Slot A — `PROPOSED — pending owner approval` — Adequate — M41
+#### Slot A — `PUBLISHED 2026-12-24` — Adequate — M41
+
+Set to `PUBLISHED` on 2026-12-24 as part of the two-article batch (C54, M41), under the owner’s instruction to write the next two articles with generated images and push to main. §5.2 claim applied. The published count is 204.
+
+Note added 2026-12-24: neither Dubai Municipality’s bulky-waste announcement nor its Waste Segregation Guide names a garden statue, urn or stone plinth, so no eligibility, staging or disposal rule is stated. Masonry or wired plinths stay with a builder or electrician, pots of soil stay with the soil-and-pots guide, outdoor furniture sets stay with the garden-furniture guide, and pergolas, sheds, decks, gazebos and fences stay blocked under G24. Original unbranded editorial cover, OG and body images were generated and visually inspected on 2026-12-24.
 
 - **ID:** M41
 - **Primary keyword:** garden statue removal dubai
