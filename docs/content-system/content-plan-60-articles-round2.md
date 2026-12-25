@@ -1044,7 +1044,11 @@ Note added 2026-12-24: neither Dubai Municipality’s bulky-waste announcement n
 - **Internal links:** `/blog/dubai-municipality-bulky-waste` — anchor: “the bulky-waste guide”; `/blog/soil-sand-pots-disposal-dubai`; `/blog/garden-furniture-disposal-dubai`
 - **Why this slot:** A statue or heavy garden ornament, not pots of soil and not a garden furniture set. A pergola, fence or deck stays blocked under G24.
 
-#### Slot B — `PROPOSED — pending owner approval` — Adequate — K31
+#### Slot B — `PUBLISHED 2026-12-25` — Adequate — K31
+
+Set to `PUBLISHED` on 2026-12-25 as part of the two-article batch (K31, A55), under the owner’s instruction to write the next two articles with generated images and push to main. §5.2 claim applied. The published count is 206.
+
+Note added 2026-12-25: facts rest on Dubai Municipality’s Waste Segregation Guide as published across the site and on the waste-removal, garbage-removal and commercial junk-removal pages. The guide names no wedding hall, floral foam, cut flowers, balloons, tulle or foam-board signage, so no recyclability, venue, deposit, contract or penalty rule is stated. Exhibition-stand carpentry (K20) and restaurant/banquet furniture (K21) remain blocked, and small community-hall bookings stay with K27. Original unbranded editorial cover, OG and body images were generated and visually inspected on 2026-12-25.
 
 - **ID:** K31
 - **Primary keyword:** wedding hall decor waste dubai
@@ -1054,12 +1058,16 @@ Note added 2026-12-24: neither Dubai Municipality’s bulky-waste announcement n
 - **Cluster:** K · Waste collection (SC6)
 - **Money page:** `/services/waste-removal`
 - **Supports targets:** 6 — 6 (waste collection service Dubai)
-- **Internal links:** `/services/waste-removal` — anchor: “waste collection after the event”; `/blog/community-hall-event-waste-dubai` (once live)
+- **Internal links:** `/services/waste-removal` — anchor: “waste collection after the event”; `/blog/community-hall-event-waste-dubai`
 - **Why this slot:** Loose leftover décor and bagged waste after a wedding-hall event, not exhibition-stand waste (K20 stays blocked) and not restaurant furniture (K21 stays blocked).
 
 ### Day 26 — Tuesday 22 December 2026
 
-#### Slot A — `PROPOSED — pending owner approval` — Adequate — A55
+#### Slot A — `PUBLISHED 2026-12-25` — Adequate — A55
+
+Set to `PUBLISHED` on 2026-12-25 as part of the two-article batch (K31, A55), under the owner’s instruction to write the next two articles with generated images and push to main. §5.2 claim applied. The published count is 206.
+
+Note added 2026-12-25: facts rest on Dubai Municipality’s Waste Segregation Guide and bulky-waste announcement as published across the site. The guide directs e-waste, batteries and lamps to a Smart Sustainability Oasis or an approved e-waste processor and does not name turntables, vinyl records or record sleeves, so no vinyl recyclability, valuation, resale or donation-shop rule is stated. Keyboards and amplifiers stay with E33, guitars with A43, drum kits with A37, e-waste routes with the e-waste guide, and pianos remain blocked. Original unbranded editorial cover, OG and body images were generated and visually inspected on 2026-12-25.
 
 - **ID:** A55
 - **Primary keyword:** turntable removal dubai

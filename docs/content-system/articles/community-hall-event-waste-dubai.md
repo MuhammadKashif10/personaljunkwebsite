@@ -157,4 +157,4 @@ No. It is the hall’s, so tell the hall. A broken piece you hired belongs to th
 
 ### Is this the same as clearing a wedding hall?
 
-No. This note is the bagged and boxed waste of one booking. A large décor load is a different job, and this page does not describe it.
+No. This note is the bagged and boxed waste of one booking. A large décor load after a reception or banquet follows the [wedding-hall décor waste note](/blog/wedding-hall-decor-waste-dubai).

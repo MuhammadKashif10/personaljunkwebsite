@@ -536,11 +536,61 @@ export const fileImages = {
     width: 1536,
     height: 1024,
     alt: "A top-down villa courtyard and side-passage plan showing a decorative garden ornament on a square plinth separated from potted plants, with measuring lines and route arrows through steps and garden gates."
+  },
+  "wedding-hall-decor-waste-dubai-cover": {
+    src: "/images/articles/wedding-hall-decor-waste-dubai-cover.webp",
+    og: "/images/articles/wedding-hall-decor-waste-dubai-cover-1200x630.webp",
+    width: 1920,
+    height: 1080,
+    alt: "A bright marble-floored banquet hall after an event, with flattened cardboard boxes, a lined crate of cut white flowers, folded pale draping and tied dark and clear waste bags grouped in the foreground, separated from stacked chairs along the far walls and a clear path to double wooden doors."
+  },
+  "wedding-hall-decor-waste-dubai-body": {
+    src: "/images/articles/wedding-hall-decor-waste-dubai-body.webp",
+    width: 1536,
+    height: 1024,
+    alt: "A top-down banquet hall floor plan showing stacked venue chairs and round tables kept in a separate zone from staged cartons, floral crates and tied bags, with arrows tracing a clear corridor route through double doors to a service lift and exit."
+  },
+  "turntable-removal-dubai-cover": {
+    src: "/images/articles/turntable-removal-dubai-cover.webp",
+    og: "/images/articles/turntable-removal-dubai-cover-1200x630.webp",
+    width: 1920,
+    height: 1080,
+    alt: "A wooden-plinth home turntable with its clear acrylic dust cover closed over the platter and tonearm, resting on a pale oak sideboard beside a wooden crate of plain vinyl record sleeves in a sunlit living room with an open doorway to a hallway."
+  },
+  "turntable-removal-dubai-body": {
+    src: "/images/articles/turntable-removal-dubai-body.webp",
+    width: 1536,
+    height: 1024,
+    alt: "A top-down living room and hallway floor plan showing a turntable and coiled lead on a sideboard separated from two compact record crates and grouped audio cables, with measuring lines and route arrows leading through the doorway and hallway to the front door."
   }
 };
 
 /** Newest first. */
 export const filePosts = [
+  {
+    slug: "turntable-removal-dubai",
+    title: "A turntable and a crate of vinyl",
+    excerpt: "Check record sleeves for keepsakes, unplug the deck without opening the casing, lock the tonearm and lid, split overloaded crates if needed, keep sprays apart, and photograph the route out.",
+    publishedAt: "2026-12-25T05:00:05.000Z",
+    cover: "turntable-removal-dubai-cover",
+    services: ["junk-removal"],
+    seoTitle: "Prepare a turntable and vinyl crate before booking removal",
+    seoDescription: "Turntable removal in Dubai: check sleeves for keepsakes, unplug and lock the tonearm, split heavy vinyl crates safely, and keep cleaning sprays apart.",
+    ogTitle: "The turntable, the vinyl crate and the route",
+    ogDescription: "A turntable and a crate of vinyl."
+  },
+  {
+    slug: "wedding-hall-decor-waste-dubai",
+    title: "Leftover décor after a wedding-hall event",
+    excerpt: "Confirm venue strike windows, separate hired props and house furniture, split wet florals, draping, signage and glass, keep cylinders and batteries out, and photograph each staged group.",
+    publishedAt: "2026-12-25T05:00:00.000Z",
+    cover: "wedding-hall-decor-waste-dubai-cover",
+    services: ["waste-removal"],
+    seoTitle: "Sort leftover wedding-hall décor waste before load-out",
+    seoDescription: "Wedding hall decor waste in Dubai: confirm venue strike rules, separate hired props, sort florals, draping, signage and glass, and keep gas cylinders out.",
+    ogTitle: "The ballroom strike, the props and the dock",
+    ogDescription: "Leftover décor after a wedding-hall event."
+  },
   {
     slug: "garden-statue-removal-dubai",
     title: "A garden statue that has to come off a plinth",
