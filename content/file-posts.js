@@ -562,11 +562,61 @@ export const fileImages = {
     width: 1536,
     height: 1024,
     alt: "A top-down living room and hallway floor plan showing a turntable and coiled lead on a sideboard separated from two compact record crates and grouped audio cables, with measuring lines and route arrows leading through the doorway and hallway to the front door."
+  },
+  "iftar-packaging-waste-dubai-cover": {
+    src: "/images/articles/iftar-packaging-waste-dubai-cover.webp",
+    og: "/images/articles/iftar-packaging-waste-dubai-cover-1200x630.webp",
+    width: 1920,
+    height: 1080,
+    alt: "A bright tiled kitchen floor beside an open doorway to a hallway, holding four separated groups: a flat stack of brown cardboard boxes, stacked clean aluminium foil trays, a tied clear bag of plain plastic water bottles, and two tied black waste bags standing inside a shallow grey plastic tub."
+  },
+  "iftar-packaging-waste-dubai-body": {
+    src: "/images/articles/iftar-packaging-waste-dubai-body.webp",
+    width: 1536,
+    height: 1024,
+    alt: "A top-down home kitchen and hallway floor plan showing flattened cardboard boxes, stacked foil trays with clear bags of bottles, and tied dark waste bags inside a floor tub grouped in separate zones, with arrows tracing a clear route through the doorway and hallway to the front door."
+  },
+  "headboard-removal-dubai-cover": {
+    src: "/images/articles/headboard-removal-dubai-cover.webp",
+    og: "/images/articles/headboard-removal-dubai-cover-1200x630.webp",
+    width: 1920,
+    height: 1080,
+    alt: "A sunlit modern bedroom with a detached pale beige tufted fabric headboard leaning upright beside the open doorway next to a small clear bag of bolts, while the bed frame and dressed mattress stay in place against the far wall and a clear hallway opens beyond the door."
+  },
+  "headboard-removal-dubai-body": {
+    src: "/images/articles/headboard-removal-dubai-body.webp",
+    width: 1536,
+    height: 1024,
+    alt: "A top-down bedroom, L-shaped corridor and lift floor plan showing a bed frame remaining against the wall and a detached headboard beside the doorway, with dashed measuring lines across the headboard, doorway, corridor turn and lift opening and route arrows leading out."
   }
 };
 
 /** Newest first. */
 export const filePosts = [
+  {
+    slug: "headboard-removal-dubai",
+    title: "A headboard when the bed frame is staying",
+    excerpt: "Check whether the bed frame stands without the headboard, confirm wall fixings and hidden wiring, bag the staying bed’s bolts separately, and measure the panel against doorways and lifts.",
+    publishedAt: "2026-12-26T05:00:05.000Z",
+    cover: "headboard-removal-dubai-cover",
+    services: ["furniture-removal"],
+    seoTitle: "Check bed support and lift size for headboard removal",
+    seoDescription: "Headboard removal in Dubai when the bed frame stays: check divan struts, structural rails and wall cleats, bag bolts separately, and measure doors and lifts.",
+    ogTitle: "The headboard, the staying frame and the lift",
+    ogDescription: "A headboard when the bed frame is staying."
+  },
+  {
+    slug: "iftar-packaging-waste-dubai",
+    title: "Iftar packaging after a home gathering",
+    excerpt: "Hold back borrowed dishes, separate dry cartons, rinsed foil trays and clear bottle bags from wet food scraps, keep fuel tins and warm charcoal out, and count each group before booking.",
+    publishedAt: "2026-12-26T05:00:00.000Z",
+    cover: "iftar-packaging-waste-dubai-cover",
+    services: ["junk-removal"],
+    seoTitle: "Sort iftar packaging waste cleanly after a home gathering",
+    seoDescription: "Iftar packaging waste in Dubai: hold back borrowed dishes, sort dry cartons, foil trays and bottles from wet scraps, keep fuel tins out, and count each group.",
+    ogTitle: "The cartons, the foil trays and the kitchen bags",
+    ogDescription: "Iftar packaging after a home gathering."
+  },
   {
     slug: "turntable-removal-dubai",
     title: "A turntable and a crate of vinyl",

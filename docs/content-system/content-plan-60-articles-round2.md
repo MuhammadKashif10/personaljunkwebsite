@@ -1080,7 +1080,11 @@ Note added 2026-12-25: facts rest on Dubai Municipality’s Waste Segregation Gu
 - **Internal links:** `/` — anchor: “junk collection for the crate and the player”; `/blog/keyboard-and-amplifier-removal-dubai`; `/blog/e-waste-disposal-dubai`
 - **Why this slot:** A turntable and vinyl crate, not a keyboard and amplifier, not a guitar, and not a general e-waste guide. A piano stays blocked.
 
-#### Slot B — `PROPOSED — pending owner approval` — Adequate — F38
+#### Slot B — `PUBLISHED 2026-12-26` — Adequate — F38
+
+Set to `PUBLISHED` on 2026-12-26 as part of the two-article batch (F38, C55), under the owner’s instruction to write the next two articles with generated images and push to main. §5.2 claim applied. The published count is 208.
+
+Note added 2026-12-26: facts rest on Dubai Municipality’s Waste Segregation Guide as published across the site and on the bins, junk-removal and garbage-removal pages. No Ramadan building-hour schedule, municipal timetable, food-donation charity or penalty is stated. Pre-Ramadan whole-home clear-outs stay with the pre-Ramadan guide, commercial caterer cartons stay with F30, everyday takeaway container stacks stay with F34, and general cardboard remains `DO NOT WRITE`. Original unbranded editorial cover, OG and body images were generated and visually inspected on 2026-12-26.
 
 - **ID:** F38
 - **Primary keyword:** iftar packaging waste dubai
@@ -1095,7 +1099,11 @@ Note added 2026-12-25: facts rest on Dubai Municipality’s Waste Segregation Gu
 
 ### Day 27 — Wednesday 23 December 2026
 
-#### Slot A — `PROPOSED — pending owner approval` — Strong — C55
+#### Slot A — `PUBLISHED 2026-12-26` — Strong — C55
+
+Set to `PUBLISHED` on 2026-12-26 as part of the two-article batch (F38, C55), under the owner’s instruction to write the next two articles with generated images and push to main. §5.2 claim applied. The published count is 208.
+
+Note added 2026-12-26: facts rest on Dubai Municipality’s Waste Segregation Guide and bulky-waste announcement as published across the site and on the furniture-removal and bed-frame pages. Neither municipal source names a standalone headboard separately, so no headboard-specific eligibility, tenancy, wall-patching or donation-charity rule is stated. Full bed frames stay with the bed-frame guide, mattresses stay with the mattress guide, and bunk beds and baby cots remain `DO NOT WRITE`. Original unbranded editorial cover, OG and body images were generated and visually inspected on 2026-12-26.
 
 - **ID:** C55
 - **Primary keyword:** headboard removal dubai

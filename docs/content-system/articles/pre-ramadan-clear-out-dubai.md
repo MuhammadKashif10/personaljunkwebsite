@@ -1,6 +1,6 @@
 The best time to clear out the home for Ramadan is in the weeks before it begins. Once the month starts, routines change: days are shaped around fasting and iftar, evenings fill with family and guests, and the energy for carrying furniture and sorting storage rooms is better spent elsewhere. Finishing the heavy work beforehand means the majlis, the guest room and the kitchen are ready when they are needed.
 
-A pre-Ramadan clear-out has three practical goals: make room for hosting, pass on what others can use, and remove what is broken or no longer needed. The plan below works back from the start of the month, with a margin, because the exact start date is confirmed close to the time.
+A pre-Ramadan clear-out has three practical goals: make room for hosting, pass on what others can use, and remove what is broken or no longer needed. The plan below works back from the start of the month, with a margin, because the exact start date is confirmed close to the time. Once hosting is underway, sorting the leftover boxes, foil trays, bottles and bags after a meal follows the [iftar-packaging note](/blog/iftar-packaging-waste-dubai).
 
 ## Why clear out before the month rather than during it
 

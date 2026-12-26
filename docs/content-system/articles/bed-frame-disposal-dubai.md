@@ -28,7 +28,7 @@ A base with a motor, handset, power supply or under-bed lighting has electrical 
 
 ### Bunk beds, loft beds and headboards
 
-Bunk and loft beds have guard rails, ladders and more fixings than a standard frame, and the upper section must be supported while it is taken down. If a bunk bed is part of a wider clear-out of a child's bedroom, the [children's room clearance guide](/blog/childrens-room-clearance-dubai) covers the sorting around it. A headboard may be bolted to the frame or fixed to the wall. A wall-mounted headboard is effectively a fitting: in rented property, check whether it belongs to the landlord before you remove it, and expect fixing holes to be part of the handover conversation.
+Bunk and loft beds have guard rails, ladders and more fixings than a standard frame, and the upper section must be supported while it is taken down. If a bunk bed is part of a wider clear-out of a child's bedroom, the [children's room clearance guide](/blog/childrens-room-clearance-dubai) covers the sorting around it. A headboard may be bolted to the frame or fixed to the wall. A wall-mounted headboard is effectively a fitting: in rented property, check whether it belongs to the landlord before you remove it, and expect fixing holes to be part of the handover conversation. When only the headboard is leaving and the bed frame itself is staying, follow the [headboard note](/blog/headboard-removal-dubai).
 
 ## Decide whether it leaves in one piece
 
