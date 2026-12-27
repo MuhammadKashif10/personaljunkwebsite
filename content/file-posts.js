@@ -588,11 +588,47 @@ export const fileImages = {
     width: 1536,
     height: 1024,
     alt: "A top-down bedroom, L-shaped corridor and lift floor plan showing a bed frame remaining against the wall and a detached headboard beside the doorway, with dashed measuring lines across the headboard, doorway, corridor turn and lift opening and route arrows leading out."
+  },
+  "burst-bin-bag-landing-dubai-body": {
+    src: "/images/articles/burst-bin-bag-landing-dubai-body.webp",
+    width: 1536,
+    height: 1024,
+    alt: "Top-down architectural floor plan showing two tied rubbish bags held inside a grey tub with a closed box in a flat staging zone, and a dashed route out through the apartment doorway across a clear tower landing past a closed chute recess to the lift."
+  },
+  "evaporative-cooler-removal-dubai-body": {
+    src: "/images/articles/evaporative-cooler-removal-dubai-body.webp",
+    width: 1536,
+    height: 1024,
+    alt: "Top-down architectural floor plan showing an evaporative air cooler beside a coiled power cord and round drain bucket on a tiled balcony, with width markers and a dashed exit path through the sliding terrace door, living room and corridor to the outer door."
   }
 };
 
 /** Newest first. */
 export const filePosts = [
+  {
+    slug: "evaporative-cooler-removal-dubai",
+    title: "An evaporative cooler at the end of summer",
+    excerpt: "Confirm it is a water cooler rather than a refrigerant AC, unplug and drain the tank completely, let damp pads drip dry, remove remote batteries, check wheels, and measure the exit route.",
+    publishedAt: "2026-12-27T05:00:05.000Z",
+    cover: "what-we-take-cover",
+    services: ["junk-removal"],
+    seoTitle: "Drain and measure before evaporative cooler removal in Dubai",
+    seoDescription: "Evaporative cooler removal in Dubai: tell it apart from a refrigerant AC, drain the water tank safely, let pads drip dry, check wheels, and measure doorways.",
+    ogTitle: "The cooler, the drained tank and the balcony door",
+    ogDescription: "An evaporative cooler at the end of summer."
+  },
+  {
+    slug: "burst-bin-bag-landing-dubai",
+    title: "A burst bin bag on a tower landing",
+    excerpt: "Confirm whose bag broke, report unknown spills to security, box sharp shards, double-bag leaks in a tub back inside your flat, alert housekeeping for mopping, and count any remaining bags.",
+    publishedAt: "2026-12-27T05:00:00.000Z",
+    cover: "bagged-rubbish-chute-out-of-use-dubai-cover",
+    services: ["junk-removal"],
+    seoTitle: "Handle a burst bin bag on a tower landing safely in Dubai",
+    seoDescription: "Burst bin bag on a landing in Dubai: check whose bag tore, report unknown spills, box sharp shards, stage double-bagged leaks indoors, and alert housekeeping.",
+    ogTitle: "The burst bag, the clear landing and the tub",
+    ogDescription: "A burst bin bag on a tower landing."
+  },
   {
     slug: "headboard-removal-dubai",
     title: "A headboard when the bed frame is staying",

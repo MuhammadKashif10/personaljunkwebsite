@@ -1,6 +1,6 @@
 The item is one pedestal fan that will not fold. It stands on a base, the head is on a pole, and a joint that used to close does not close. Unplug it, name the joint that has stopped, and keep the fan as one line. That is the job. A balcony full of clutter is not. A fan fixed to a ceiling is not.
 
-This note is one freestanding fan. Several unlike machines on one list, each with its own disconnection, is the [old-appliance guide](/blog/old-appliance-removal-dubai). What a household load can include, including a fan that rides with other items, is the [acceptance list](/blog/what-we-take-dubai). A mixed balcony, with racks, buckets and more than one fan, is the [balcony guide](/blog/balcony-clearance-dubai). Come back here when the question is one pedestal fan and the fold that will not happen.
+This note is one freestanding fan. Several unlike machines on one list, each with its own disconnection, is the [old-appliance guide](/blog/old-appliance-removal-dubai). What a household load can include, including a fan that rides with other items, is the [acceptance list](/blog/what-we-take-dubai). A mixed balcony, with racks, buckets and more than one fan, is the [balcony guide](/blog/balcony-clearance-dubai). A wheeled desert or evaporative air cooler with a water reservoir and cooling pads stays on the [evaporative-cooler note](/blog/evaporative-cooler-removal-dubai). Come back here when the question is one pedestal fan and the fold that will not happen.
 
 ## Make sure it is a pedestal fan
 

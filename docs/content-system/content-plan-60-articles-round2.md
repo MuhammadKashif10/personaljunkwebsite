@@ -1116,7 +1116,11 @@ Note added 2026-12-26: facts rest on Dubai Municipality’s Waste Segregation Gu
 - **Internal links:** `/services/furniture-removal` — anchor: “furniture removal for the headboard only”; `/blog/bed-frame-disposal-dubai`; `/blog/mattress-disposal-dubai`
 - **Why this slot:** A headboard on its own, not a bed frame, not a mattress, and not a bunk bed or baby cot (both stay DO NOT WRITE).
 
-#### Slot B — `PROPOSED — pending owner approval` — Adequate — F39
+#### Slot B — `PUBLISHED 2026-12-27` — Adequate — F39
+
+Set to `PUBLISHED` on 2026-12-27 as part of the two-article batch (F39, A56), under the owner’s instruction to write the next two articles and push to main (with owner-approved image fallback after image-generation quota exhaustion: reused inspected cover `bagged-rubbish-chute-out-of-use-dubai-cover` plus newly generated programmatic architectural WebP body diagram visually inspected on 2026-12-27). §5.2 claim applied. The published count is 210.
+
+Note added 2026-12-27: facts rest on Dubai Municipality’s Waste Segregation Guide as published across the site and on the bins, illegal-dumping, junk-removal and garbage-removal pages. No building fine, corridor penalty or housekeeping timetable is stated; floor sanitising, biohazard clean-up and chemical/clinical spill remediation are explicitly excluded. Closed-chute backlogs stay with F37, party chute overflow stays with F33, and illegal-dumping rules stay with the dumping fines guide.
 
 - **ID:** F39
 - **Primary keyword:** burst bin bag on a landing dubai
@@ -1126,12 +1130,16 @@ Note added 2026-12-26: facts rest on Dubai Municipality’s Waste Segregation Gu
 - **Cluster:** F · Rubbish, trash and cardboard (SC3)
 - **Money page:** `/services/junk-removal`
 - **Supports targets:** 10, 9 — 10 (trash pickup Dubai); 9 (rubbish removal service)
-- **Internal links:** `/services/junk-removal` — anchor: “a trash pickup from the landing”; `/blog/bagged-rubbish-chute-out-of-use-dubai` (once live)
+- **Internal links:** `/services/junk-removal` — anchor: “a trash pickup from the landing”; `/blog/bagged-rubbish-chute-out-of-use-dubai`
 - **Why this slot:** A burst bag on a landing or bin-store floor, not a chute-closed situation and not illegal-dumping guidance already published.
 
 ### Day 28 — Thursday 24 December 2026
 
-#### Slot A — `PROPOSED — pending owner approval` — Strong — A56
+#### Slot A — `PUBLISHED 2026-12-27` — Strong — A56
+
+Set to `PUBLISHED` on 2026-12-27 as part of the two-article batch (F39, A56), under the owner’s instruction to write the next two articles and push to main (with owner-approved image fallback after image-generation quota exhaustion: reused inspected cover `what-we-take-cover` plus newly generated programmatic architectural WebP body diagram visually inspected on 2026-12-27). §5.2 claim applied. The published count is 210.
+
+Note added 2026-12-27: facts rest on Dubai Municipality’s Waste Segregation Guide and bulky-waste announcement as published across the site and on the bins, e-waste, junk-removal and appliance-disposal pages. Neither municipal source names an evaporative or desert cooler specifically, so no eligibility, drainage or staging rule is stated. Refrigerant AC units stay with the old AC unit guide, passive ice chests stay with A44, pedestal fans stay with E39, dehumidifiers stay with E35, and whole terraces stay with the balcony clearance guide.
 
 - **ID:** A56
 - **Primary keyword:** evaporative cooler removal dubai
