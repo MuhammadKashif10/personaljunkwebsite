@@ -606,6 +606,30 @@ export const fileImages = {
 /** Newest first. */
 export const filePosts = [
   {
+    slug: "bar-cart-removal-dubai",
+    title: "A bar cart that is no longer used",
+    excerpt: "Check ownership, empty every bottle and glass, lift out loose mirrored shelves without forcing bonded panels, inspect the castors, and measure handles and wheels against doors and lifts.",
+    publishedAt: "2026-12-28T05:00:05.000Z",
+    cover: "old-furniture-disposal-cover",
+    services: ["furniture-removal"],
+    seoTitle: "Prepare glass shelves and wheels for bar cart removal Dubai",
+    seoDescription: "Bar cart removal in Dubai: empty bottles and stemware, secure loose or cracked mirrored shelves, check castors, and measure handles against doorways and lifts.",
+    ogTitle: "The bar cart, the mirrored tiers and the doorway",
+    ogDescription: "A bar cart that is no longer used."
+  },
+  {
+    slug: "bbq-leftover-trash-bags-dubai",
+    title: "Trash bags left after a barbecue",
+    excerpt: "Keep charcoal stone cold and fuel canisters out, hold back reusable dishes, sort wet scraps and skewers from rinsed foil trays and bottles, keep bags in shade, and count each group.",
+    publishedAt: "2026-12-28T05:00:00.000Z",
+    cover: "iftar-packaging-waste-dubai-cover",
+    services: ["junk-removal"],
+    seoTitle: "Sort and clear BBQ leftover trash bags safely in Dubai",
+    seoDescription: "BBQ leftover trash bags in Dubai: keep charcoal cold and gas canisters out, pack skewers and broken glass safely, stage bags in shade, and count each group.",
+    ogTitle: "Cold ash, sorted bags and a shaded staging spot",
+    ogDescription: "Trash bags left after a barbecue."
+  },
+  {
     slug: "evaporative-cooler-removal-dubai",
     title: "An evaporative cooler at the end of summer",
     excerpt: "Confirm it is a water cooler rather than a refrigerant AC, unplug and drain the tank completely, let damp pads drip dry, remove remote batteries, check wheels, and measure the exit route.",

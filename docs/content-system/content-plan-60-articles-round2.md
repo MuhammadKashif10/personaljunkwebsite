@@ -1152,7 +1152,11 @@ Note added 2026-12-27: facts rest on Dubai Municipality’s Waste Segregation Gu
 - **Internal links:** `/` — anchor: “junk removal for the cooler”; `/blog/old-ac-unit-disposal-dubai`; `/blog/cooler-box-removal-dubai`; `/blog/pedestal-fan-removal-dubai`; `/blog/dehumidifier-removal-dubai`
 - **Why this slot:** A desert or evaporative cooler, not an AC unit, not a store-room cooler box, not a pedestal fan, and not a dehumidifier.
 
-#### Slot B — `PROPOSED — pending owner approval` — Adequate — F40
+#### Slot B — `PUBLISHED 2026-12-28` — Adequate — F40
+
+Set to `PUBLISHED` on 2026-12-28 as part of the two-article batch (F40, C56), under the owner’s instruction to write the next two articles using existing available images and push to main. Reused existing inspected images: `iftar-packaging-waste-dubai-cover` (cover + OG) and `gated-community-access-plan` (body); neither shows a barbecue, and the body text states so honestly. §5.2 claim applied. The published count is 212.
+
+Note added 2026-12-28: facts rest on Dubai Municipality’s Waste Segregation Guide as published across the site and on the bins, illegal-dumping, BBQ grill, junk-removal and garbage-removal pages. The guide names no barbecue ash, wooden skewers or disposable barbecue trays separately, so no ash-recyclability, community-bin timetable, park-barbecue rule or penalty is stated. Gas cylinders, disposable fuel cartridges, lighter fluid and hot ash stay excluded; the grill itself stays with the BBQ grill disposal guide, fire pits stay with M40, patio heaters stay with M37, and multi-room weekend house-guest rubbish stays with F36.
 
 - **ID:** F40
 - **Primary keyword:** bbq leftover trash bags dubai
@@ -1167,7 +1171,11 @@ Note added 2026-12-27: facts rest on Dubai Municipality’s Waste Segregation Gu
 
 ### Day 29 — Friday 25 December 2026
 
-#### Slot A — `PROPOSED — pending owner approval` — Adequate — C56
+#### Slot A — `PUBLISHED 2026-12-28` — Adequate — C56
+
+Set to `PUBLISHED` on 2026-12-28 as part of the two-article batch (F40, C56), under the owner’s instruction to write the next two articles using existing available images and push to main. Reused existing inspected images: `old-furniture-disposal-cover` (cover + OG) and `tower-route-measurement` (body); neither shows a bar cart, and the body text states so honestly. §5.2 claim applied. The published count is 212.
+
+Note added 2026-12-28: facts rest on Dubai Municipality’s Waste Segregation Guide and bulky-waste announcement as published across the site and on the furniture-removal, bins, donate-furniture and bulky-waste pages. Neither municipal source names a bar cart or tea trolley separately, so no cart-specific eligibility, staging, tenancy or charity rule is stated. Kitchen prep trolleys stay with the kitchen-trolley note, closed drinks cabinets stay with C48, bar stools stay with C37, and hallway console tables stay with C45.
 
 - **ID:** C56
 - **Primary keyword:** bar cart removal dubai
@@ -1177,7 +1185,7 @@ Note added 2026-12-27: facts rest on Dubai Municipality’s Waste Segregation Gu
 - **Cluster:** C · Furniture (SC1)
 - **Money page:** `/services/furniture-removal`
 - **Supports targets:** 5 — 5 (furniture removal Dubai)
-- **Internal links:** `/services/furniture-removal` — anchor: “furniture removal for the cart”; `/blog/freestanding-kitchen-trolley-dubai`; `/blog/drinks-cabinet-removal-dubai` (once live)
+- **Internal links:** `/services/furniture-removal` — anchor: “furniture removal for the cart”; `/blog/freestanding-kitchen-trolley-dubai`; `/blog/drinks-cabinet-removal-dubai`
 - **Why this slot:** A drinks bar cart or tea trolley, not a freestanding kitchen trolley and not a drinks cabinet.
 
 #### Slot B — `PROPOSED — pending owner approval` — Adequate — F41
