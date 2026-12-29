@@ -1188,7 +1188,11 @@ Note added 2026-12-28: facts rest on Dubai Municipality’s Waste Segregation Gu
 - **Internal links:** `/services/furniture-removal` — anchor: “furniture removal for the cart”; `/blog/freestanding-kitchen-trolley-dubai`; `/blog/drinks-cabinet-removal-dubai`
 - **Why this slot:** A drinks bar cart or tea trolley, not a freestanding kitchen trolley and not a drinks cabinet.
 
-#### Slot B — `PROPOSED — pending owner approval` — Adequate — F41
+#### Slot B — `PUBLISHED 2026-12-29` — Adequate — F41
+
+Set to `PUBLISHED` on 2026-12-29 as part of the two-article batch (F41, F42), under the owner’s instruction to write the next two articles and push to main. Reused existing inspected images: `garage-clearance-dubai-cover` (cover + OG) and `article-garage-clearance-dubai-body` (body); neither shows a garage sale specifically, and the body text states so honestly. §5.2 claim applied. The published count is 214.
+
+Note added 2026-12-29: facts rest on Dubai Municipality’s Waste Segregation Guide as published across the site and on the bins, illegal-dumping, e-waste, donate-furniture, garage-clearance and junk-removal pages. No community sale-permit rule, bin schedule, fine amount, resale valuation or named charity is stated. Full packed villa garage clearances stay with the garage clearance guide, pure moving cartons stay with the packing-material guide, and paint tins, solvents, aerosols, gas cylinders and chemicals stay excluded.
 
 - **ID:** F41
 - **Primary keyword:** garage sale leftover trash dubai
@@ -1203,7 +1207,11 @@ Note added 2026-12-28: facts rest on Dubai Municipality’s Waste Segregation Gu
 
 ### Day 30 — Saturday 26 December 2026
 
-#### Slot A — `PROPOSED — pending owner approval` — Adequate — F42
+#### Slot A — `PUBLISHED 2026-12-29` — Adequate — F42
+
+Set to `PUBLISHED` on 2026-12-29 as part of the two-article batch (F41, F42), under the owner’s instruction to write the next two articles and push to main. Reused existing inspected images: `weekend-junk-removal-cover` (cover + OG) and `crew-arrival-route-plan` (body); neither shows a children’s party specifically, and the body text states so honestly. §5.2 claim applied. The published count is 214.
+
+Note added 2026-12-29: facts rest on Dubai Municipality’s Waste Segregation Guide as published across the site and on the bins, gift-wrapping, party-rubbish, service-lift, walk-up stairs and junk-removal pages. The guide names no latex balloons, foil balloons, piñatas or cake boards separately, so no recycling claim is invented for them, and no building corridor penalty, deposit rule or housekeeping timetable is stated. Adult chute-limit party bags stay with F33, standalone gift wrap with F35, outgrown toy chests with C52, and whole children’s bedrooms with the children’s-room clearance guide; helium canisters, aerosols and button batteries stay out of general rubbish sacks.
 
 - **ID:** F42
 - **Primary keyword:** kids party trash bags dubai
@@ -1213,7 +1221,7 @@ Note added 2026-12-28: facts rest on Dubai Municipality’s Waste Segregation Gu
 - **Cluster:** F · Rubbish, trash and cardboard (SC1)
 - **Money page:** `/services/junk-removal`
 - **Supports targets:** 10, 9 — 10 (trash pickup Dubai); 9 (rubbish removal service)
-- **Internal links:** `/services/junk-removal` — anchor: “a trash pickup after the party”; `/blog/party-rubbish-chute-dubai` (once live)
+- **Internal links:** `/services/junk-removal` — anchor: “a trash pickup after the party”; `/blog/party-rubbish-chute-dubai`
 - **Why this slot:** A children’s-party trash load, not the adult party-and-chute article and not a toy-chest or children’s-room furniture piece.
 
 #### Slot B — `PROPOSED — pending owner approval` — Strong — F43

@@ -606,6 +606,30 @@ export const fileImages = {
 /** Newest first. */
 export const filePosts = [
   {
+    slug: "kids-party-trash-bags-dubai",
+    title: "Trash bags after a children’s party",
+    excerpt: "Set aside hired props and gifts, keep helium tanks and button batteries out, deflate balloon arches, separate wet cake waste from dry toy cartons, and count every bag indoors.",
+    publishedAt: "2026-12-29T05:00:05.000Z",
+    cover: "weekend-junk-removal-cover",
+    services: ["junk-removal"],
+    seoTitle: "Clear kids party trash bags and balloon waste safely Dubai",
+    seoDescription: "Kids party trash bags in Dubai: rescue hired props and gifts, keep helium tanks and button batteries out, deflate balloons, sort wet cake waste, and count bags.",
+    ogTitle: "Balloons, cake boxes, toy cartons and clear bags",
+    ogDescription: "Trash bags after a children’s party."
+  },
+  {
+    slug: "garage-sale-leftover-trash-dubai",
+    title: "Leftover trash after a garage sale",
+    excerpt: "Rescue kept tables and paid items, keep unsold boxes off the kerb, box broken ceramics, flatten display cartons, pull out batteries and paint, and count every leftover group.",
+    publishedAt: "2026-12-29T05:00:00.000Z",
+    cover: "garage-clearance-dubai-cover",
+    services: ["junk-removal"],
+    seoTitle: "Sort and clear garage sale leftover trash cleanly in Dubai",
+    seoDescription: "Garage sale leftover trash in Dubai: rescue kept tables and paid holds, box sharp shards, flatten display cartons, keep paint and batteries out, and count bags.",
+    ogTitle: "Unsold boxes, display cartons and a clear garage",
+    ogDescription: "Leftover trash after a garage sale."
+  },
+  {
     slug: "bar-cart-removal-dubai",
     title: "A bar cart that is no longer used",
     excerpt: "Check ownership, empty every bottle and glass, lift out loose mirrored shelves without forcing bonded panels, inspect the castors, and measure handles and wheels against doors and lifts.",
