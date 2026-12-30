@@ -600,11 +600,47 @@ export const fileImages = {
     width: 1536,
     height: 1024,
     alt: "Top-down architectural floor plan showing an evaporative air cooler beside a coiled power cord and round drain bucket on a tiled balcony, with width markers and a dashed exit path through the sliding terrace door, living room and corridor to the outer door."
+  },
+  "empty-water-bottle-stack-dubai-body": {
+    src: "/images/articles/empty-water-bottle-stack-dubai-body.webp",
+    width: 1536,
+    height: 1024,
+    alt: "Top-down architectural floor plan showing six empty pale-blue water dispenser bottles, a clear tied bag of small bottles and a flattened carton bundle inside a flat staging zone separated from two held-back jugs, with width markers and a dashed route across a clear corridor to the lift."
+  },
+  "massage-chair-removal-dubai-body": {
+    src: "/images/articles/massage-chair-removal-dubai-body.webp",
+    width: 1536,
+    height: 1024,
+    alt: "Top-down architectural floor plan showing an upright electric massage chair with coiled power cord and handset inside a living room, with width and length measurement lines across the chair, doorway, corridor and lift opening and a dashed exit route to the lift."
   }
 };
 
 /** Newest first. */
 export const filePosts = [
+  {
+    slug: "massage-chair-removal-dubai",
+    title: "A heavy electric massage chair leaving a home",
+    excerpt: "Return the backrest and footrest upright before unplugging, coil the cord and handset, leave airbag side pods shut, protect tiled floors, and measure the widest pods against doors and lifts.",
+    publishedAt: "2026-12-30T05:00:05.000Z",
+    cover: "bulky-item-tower-cover",
+    services: ["junk-removal"],
+    seoTitle: "Prepare doorways and power for massage chair removal Dubai",
+    seoDescription: "Massage chair removal in Dubai: return the chair upright before unplugging, keep side-panel wiring shut, protect floors, and measure widest pods against lifts.",
+    ogTitle: "The upright chair, the coiled cord and the doorway",
+    ogDescription: "A heavy electric massage chair leaving a home."
+  },
+  {
+    slug: "empty-water-bottle-stack-dubai",
+    title: "Empty water bottles the supplier will not take back",
+    excerpt: "Check active supplier stamps first, hold back returnable jugs, drain every bottle dry without cutting thick jugs, crush and bag thin bottles separately, and count the stack indoors.",
+    publishedAt: "2026-12-30T05:00:00.000Z",
+    cover: "bagged-rubbish-chute-out-of-use-dubai-cover",
+    services: ["junk-removal"],
+    seoTitle: "Clear an empty water bottle stack your supplier refuses",
+    seoDescription: "Empty water bottle stack in Dubai: check supplier stamps on 5-gallon jugs, drain dry without cutting jugs, crush small bottles, keep stacks indoors, and count.",
+    ogTitle: "Empty jugs, crushed bottles and a clear corridor",
+    ogDescription: "Empty water bottles the supplier will not take back."
+  },
   {
     slug: "kids-party-trash-bags-dubai",
     title: "Trash bags after a children’s party",

@@ -1224,7 +1224,11 @@ Note added 2026-12-29: facts rest on Dubai Municipality’s Waste Segregation Gu
 - **Internal links:** `/services/junk-removal` — anchor: “a trash pickup after the party”; `/blog/party-rubbish-chute-dubai`
 - **Why this slot:** A children’s-party trash load, not the adult party-and-chute article and not a toy-chest or children’s-room furniture piece.
 
-#### Slot B — `PROPOSED — pending owner approval` — Strong — F43
+#### Slot B — `PUBLISHED 2026-12-30` — Strong — F43
+
+Set to `PUBLISHED` on 2026-12-30 as the 60th and final slot of the Round 2 calendar, paired with newly admitted Cluster A article `A57` (`massage chair removal dubai`, `/blog/massage-chair-removal-dubai`) under the owner’s instruction to write the remaining Round 2 article plus one new top keyword and push to main (with reused inspected cover `bagged-rubbish-chute-out-of-use-dubai-cover` during image-generation quota cooldown plus newly generated programmatic architectural WebP body diagram visually inspected on 2026-12-30). §5.2 claim applied. The published count is 216. All 60 slots of Round 2 are now `PUBLISHED`.
+
+Note added 2026-12-30: facts rest on Dubai Municipality’s Waste Segregation Guide as published across the site and on the bins, illegal-dumping, plumbed water-dispenser, service-lift, walk-up stairs and junk-removal pages. The guide lists plastic water and soft-drink bottles among recyclable plastics and does not name returnable five-gallon polycarbonate dispenser jugs separately; no water-brand deposit fee, refund rule, recycling-centre guarantee or corridor fine is stated. Water dispenser machines stay with the plumbed water-dispenser note, cooler boxes with A44, reusable delivery crates with F25, and M28 stays held.
 
 - **ID:** F43
 - **Primary keyword:** empty water bottle stack dubai
