@@ -612,11 +612,61 @@ export const fileImages = {
     width: 1536,
     height: 1024,
     alt: "Top-down architectural floor plan showing an upright electric massage chair with coiled power cord and handset inside a living room, with width and length measurement lines across the chair, doorway, corridor and lift opening and a dashed exit route to the lift."
+  },
+  "patio-umbrella-removal-dubai-cover": {
+    src: "/images/articles/patio-umbrella-removal-dubai-cover.webp",
+    og: "/images/articles/patio-umbrella-removal-dubai-cover-1200x630.webp",
+    width: 1536,
+    height: 1024,
+    alt: "A sun-faded beige cantilever patio umbrella folded shut and tied with cord in a weathered four-piece grey concrete cross-base on travertine pavers beside a cream villa boundary wall and terracotta potted palms."
+  },
+  "patio-umbrella-removal-dubai-body": {
+    src: "/images/articles/patio-umbrella-removal-dubai-body.webp",
+    width: 1536,
+    height: 1024,
+    alt: "A folded centre-pole patio umbrella with its aluminium pole lifted cleanly out of a heavy round grey concrete umbrella stand on a shaded tiled villa terrace, with a wooden garden side gate visible down a clear paved walkway."
+  },
+  "garment-steamer-removal-dubai-cover": {
+    src: "/images/articles/garment-steamer-removal-dubai-cover.webp",
+    og: "/images/articles/garment-steamer-removal-dubai-cover-1200x630.webp",
+    width: 1536,
+    height: 1024,
+    alt: "An unplugged white and brushed-silver floor-standing garment steamer with telescopic pole, coat hanger, fabric steam hose, empty clear plastic water tank beside the wheeled base, and neatly coiled power cord on light apartment tiles."
+  },
+  "garment-steamer-removal-dubai-body": {
+    src: "/images/articles/garment-steamer-removal-dubai-body.webp",
+    width: 1536,
+    height: 1024,
+    alt: "An upright standing garment steamer parked neatly inside a clear apartment hallway near the front door, resting on a folded woven towel with its empty translucent water tank detached beside the base, steam hose looped over the lowered pole, and power cord coiled on top."
   }
 };
 
 /** Newest first. */
 export const filePosts = [
+  {
+    slug: "garment-steamer-removal-dubai",
+    title: "A standing garment steamer that will not heat",
+    excerpt: "Let the boiler cool completely, unplug the lead, drain both the removable water tank and lower boiler plug, lower the telescopic pole without forcing seized locks, and keep it indoors until collected.",
+    publishedAt: "2026-12-31T05:00:05.000Z",
+    cover: "garment-steamer-removal-dubai-cover",
+    services: ["appliance-disposal"],
+    seoTitle: "Drain and unplug before garment steamer removal Dubai",
+    seoDescription: "Garment steamer removal in Dubai: let the boiler cool, drain the tank and lower boiler plug, lower the pole safely, and route dead steamers cleanly.",
+    ogTitle: "The cold boiler, the empty tank and the lowered pole",
+    ogDescription: "A standing garment steamer that will not heat."
+  },
+  {
+    slug: "patio-umbrella-removal-dubai",
+    title: "A patio umbrella and its heavy base",
+    excerpt: "Identify whether the base is solid concrete, four loose slabs or a filled plastic tank, tie wind-damaged ribs shut, leave bolted plates to a technician, and measure the pole and path to the gate.",
+    publishedAt: "2026-12-31T05:00:00.000Z",
+    cover: "patio-umbrella-removal-dubai-cover",
+    services: ["junk-removal"],
+    seoTitle: "Prepare the pole and base for patio umbrella removal Dubai",
+    seoDescription: "Patio umbrella removal in Dubai: identify concrete, slab or water-filled bases, tie shut wind-damaged ribs, check municipal limits, and measure the exit path.",
+    ogTitle: "The tied canopy, the weighted base and the side gate",
+    ogDescription: "A patio umbrella and its heavy base."
+  },
   {
     slug: "massage-chair-removal-dubai",
     title: "A heavy electric massage chair leaving a home",
