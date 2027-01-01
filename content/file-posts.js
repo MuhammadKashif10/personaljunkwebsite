@@ -638,11 +638,61 @@ export const fileImages = {
     width: 1536,
     height: 1024,
     alt: "An upright standing garment steamer parked neatly inside a clear apartment hallway near the front door, resting on a folded woven towel with its empty translucent water tank detached beside the base, steam hose looped over the lowered pole, and power cord coiled on top."
+  },
+  "changing-table-removal-dubai-cover": {
+    src: "/images/articles/changing-table-removal-dubai-cover.webp",
+    og: "/images/articles/changing-table-removal-dubai-cover-1200x630.webp",
+    width: 1536,
+    height: 1024,
+    alt: "An empty light-wood open-shelf nursery changing table with raised safety rails and two open lower shelves standing free beside an open white bedroom doorway on light porcelain tiles, with a wiped white foam changing pad on the bottom shelf."
+  },
+  "changing-table-removal-dubai-body": {
+    src: "/images/articles/changing-table-removal-dubai-body.webp",
+    width: 1536,
+    height: 1024,
+    alt: "An empty white wooden open-shelf nursery changing table on castors rolled slightly away from the bedroom wall beside an open doorway leading into a clear tiled hallway, with its white changing pad lying flat on the empty lower shelf."
+  },
+  "espresso-machine-removal-dubai-cover": {
+    src: "/images/articles/espresso-machine-removal-dubai-cover.webp",
+    og: "/images/articles/espresso-machine-removal-dubai-cover-1200x630.webp",
+    width: 1536,
+    height: 1024,
+    alt: "An unplugged brushed stainless-steel domestic countertop espresso machine on a pale quartz kitchen counter in a bright apartment kitchen, with its empty clear water tank, empty stainless drip tray, detached portafilter and neatly coiled black power cord resting beside it."
+  },
+  "espresso-machine-removal-dubai-body": {
+    src: "/images/articles/espresso-machine-removal-dubai-body.webp",
+    width: 1536,
+    height: 1024,
+    alt: "An unplugged matte-black and brushed-steel automatic bean-to-cup domestic coffee machine resting on a small folded dry cloth on a pale quartz kitchen counter near an open doorway, with its empty clear water tank, detached empty drip tray, empty grounds bin and coiled black power cord set neatly beside it."
   }
 };
 
 /** Newest first. */
 export const filePosts = [
+  {
+    slug: "espresso-machine-removal-dubai",
+    title: "A broken espresso machine on a kitchen counter",
+    excerpt: "Let the boiler cool completely, unplug the lead, empty the water tank, drip tray, grounds bin and bean hopper dry, bag loose portafilters, and route broken makers through e-waste or pickup.",
+    publishedAt: "2027-01-01T05:00:05.000Z",
+    cover: "espresso-machine-removal-dubai-cover",
+    services: ["appliance-disposal"],
+    seoTitle: "Cool and drain before espresso machine removal Dubai",
+    seoDescription: "Espresso machine removal in Dubai: let the boiler cool, unplug safely, empty water tank, drip tray and grounds bin, and route broken makers cleanly.",
+    ogTitle: "The cold boiler, the empty drip tray and the coiled cord",
+    ogDescription: "A broken espresso machine on a kitchen counter."
+  },
+  {
+    slug: "changing-table-removal-dubai",
+    title: "A nursery changing table once it is outgrown",
+    excerpt: "Detach any anti-tip wall strap cleanly, clear creams, medicines and batteries from open shelves, drain combo baby baths dry, inspect castors, and measure nursery doorways before booking.",
+    publishedAt: "2027-01-01T05:00:00.000Z",
+    cover: "changing-table-removal-dubai-cover",
+    services: ["furniture-removal"],
+    seoTitle: "Empty and measure before changing table removal Dubai",
+    seoDescription: "Changing table removal in Dubai: detach wall straps, clear creams and medicines, drain combo baths dry, check castors and measure nursery doorways.",
+    ogTitle: "The empty shelves, the loose frame and the nursery door",
+    ogDescription: "A nursery changing table once it is outgrown."
+  },
   {
     slug: "garment-steamer-removal-dubai",
     title: "A standing garment steamer that will not heat",
