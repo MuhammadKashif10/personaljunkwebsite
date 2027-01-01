@@ -8,7 +8,7 @@ So set the collection date first, then work backwards. Choose the spaces you are
 
 - Before a long summer trip, so you return to a clearer home.
 - When the school year changes and children have outgrown clothes, toys and furniture.
-- After a holiday period when new things have arrived and older ones have been replaced.
+- After a holiday period when new things have arrived and older ones have been replaced; if a real or artificial festive tree is leaving on its own, use our [Christmas tree disposal guide](/blog/christmas-tree-disposal-dubai).
 - Before a lease renewal, when you are deciding whether the home still fits.
 - Before family visits, when the guest room has become the storage room.
 - Before Ramadan, when the majlis, guest room and kitchen need to be ready for hosting; the [pre-Ramadan clear-out guide](/blog/pre-ramadan-clear-out-dubai) sets out a timeline.

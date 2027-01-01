@@ -664,11 +664,86 @@ export const fileImages = {
     width: 1536,
     height: 1024,
     alt: "An unplugged matte-black and brushed-steel automatic bean-to-cup domestic coffee machine resting on a small folded dry cloth on a pale quartz kitchen counter near an open doorway, with its empty clear water tank, detached empty drip tray, empty grounds bin and coiled black power cord set neatly beside it."
+  },
+  "christmas-tree-disposal-dubai-cover": {
+    src: "/images/articles/christmas-tree-disposal-dubai-cover.webp",
+    og: "/images/articles/christmas-tree-disposal-dubai-cover-1200x630.webp",
+    width: 1536,
+    height: 1024,
+    alt: "A bare, undecorated natural cut pine Christmas tree standing in a simple empty dark-metal stand on a folded beige cotton drop sheet on light porcelain tiles inside a bright apartment living room beside an open doorway, with fallen dry needles contained on the sheet."
+  },
+  "christmas-tree-disposal-dubai-body": {
+    src: "/images/articles/christmas-tree-disposal-dubai-body.webp",
+    width: 1536,
+    height: 1024,
+    alt: "An unlit artificial Christmas tree disassembled into three folded green branch sections arranged neatly beside its open empty brown cardboard storage box and a coiled unplugged power adapter on light porcelain floor tiles inside a clear apartment hallway near the front door."
+  },
+  "sun-lounger-removal-dubai-cover": {
+    src: "/images/articles/sun-lounger-removal-dubai-cover.webp",
+    og: "/images/articles/sun-lounger-removal-dubai-cover-1200x630.webp",
+    width: 1536,
+    height: 1024,
+    alt: "A weathered sun-faded aluminium and beige mesh outdoor sun lounger folded flat beside stacked faded fabric cushions on light travertine pavers of a quiet villa pool terrace beside a cream stucco boundary wall and potted palms."
+  },
+  "sun-lounger-removal-dubai-body": {
+    src: "/images/articles/sun-lounger-removal-dubai-body.webp",
+    width: 1536,
+    height: 1024,
+    alt: "Two weathered white plastic outdoor pool sun loungers stacked neatly together flat on a shaded tiled villa terrace with backrests lowered flat, positioned beside a clear paved garden walkway leading to a closed wooden side gate."
+  },
+  "soundbar-and-subwoofer-removal-dubai-cover": {
+    src: "/images/articles/soundbar-and-subwoofer-removal-dubai-cover.webp",
+    og: "/images/articles/soundbar-and-subwoofer-removal-dubai-cover-1200x630.webp",
+    width: 1536,
+    height: 1024,
+    alt: "An unplugged matte-black home theater soundbar, a compact black cube subwoofer and two small black surround speakers set neatly on a folded beige cotton cloth on light porcelain tiles beside a bare media console and open hallway doorway, with coiled black cables beside them."
+  },
+  "soundbar-and-subwoofer-removal-dubai-body": {
+    src: "/images/articles/soundbar-and-subwoofer-removal-dubai-body.webp",
+    width: 1536,
+    height: 1024,
+    alt: "A pair of unplugged dark-wood floorstanding stereo speakers and a compact black square home subwoofer parked neatly inside a clear apartment hallway near a white door, with coiled speaker wire and power leads resting inside a small open brown cardboard box beside them on light porcelain tiles."
   }
 };
 
 /** Newest first. */
 export const filePosts = [
+  {
+    slug: "christmas-tree-disposal-dubai",
+    title: "Christmas tree disposal, removal and pickup after the holidays",
+    excerpt: "Strip ornaments and hooks, drain real-tree stands dry, wrap falling needles in a drop sheet, unplug pre-lit artificial sections, and choose the cleanest post-holiday pickup route in Dubai.",
+    publishedAt: "2027-01-01T13:00:10.000Z",
+    cover: "christmas-tree-disposal-dubai-cover",
+    services: ["garden-waste-removal"],
+    seoTitle: "Christmas tree disposal, removal and pickup in Dubai",
+    seoDescription: "Christmas tree disposal, removal and pickup in Dubai: strip ornaments, drain stands, contain pine needles, unplug pre-lit trees and book clean pickup.",
+    ogTitle: "The bare tree, the dry stand and a clean hallway",
+    ogDescription: "Christmas tree disposal, removal and pickup after the holidays."
+  },
+  {
+    slug: "sun-lounger-removal-dubai",
+    title: "A sun lounger from a villa pool deck or balcony",
+    excerpt: "Separate wet or faded cushions first, lower backrest ratchets without forcing brittle resin or corroded pins, stack sound frames cleanly, and measure full length through side gates or lifts.",
+    publishedAt: "2027-01-01T13:00:05.000Z",
+    cover: "sun-lounger-removal-dubai-cover",
+    services: ["garden-waste-removal"],
+    seoTitle: "Prepare frames and cushions for sun lounger removal Dubai",
+    seoDescription: "Sun lounger removal in Dubai: separate wet cushions, lower jammed backrests safely, handle brittle plastic or teak frames, and measure gates or lifts.",
+    ogTitle: "The flat frame, the dry cushions and the side gate",
+    ogDescription: "A sun lounger from a villa pool deck or balcony."
+  },
+  {
+    slug: "soundbar-and-subwoofer-removal-dubai",
+    title: "A soundbar, subwoofer and home speakers leaving a living room",
+    excerpt: "Unplug mains power, leave wall-mounted brackets and in-wall cables to a handyman, pull remote batteries out, protect speaker cones and spikes, and route home audio gear cleanly.",
+    publishedAt: "2027-01-01T13:00:00.000Z",
+    cover: "soundbar-and-subwoofer-removal-dubai-cover",
+    services: ["appliance-disposal"],
+    seoTitle: "Soundbar, subwoofer and home speaker removal in Dubai",
+    seoDescription: "Soundbar and subwoofer removal in Dubai: unplug power, leave fixed wall mounts to a handyman, pull remote batteries, and route home speakers cleanly.",
+    ogTitle: "The unplugged bar, the subwoofer and boxed leads",
+    ogDescription: "A soundbar, subwoofer and home speakers leaving a living room."
+  },
   {
     slug: "espresso-machine-removal-dubai",
     title: "A broken espresso machine on a kitchen counter",
