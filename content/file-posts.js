@@ -703,11 +703,61 @@ export const fileImages = {
     width: 1536,
     height: 1024,
     alt: "A pair of unplugged dark-wood floorstanding stereo speakers and a compact black square home subwoofer parked neatly inside a clear apartment hallway near a white door, with coiled speaker wire and power leads resting inside a small open brown cardboard box beside them on light porcelain tiles."
+  },
+  "conference-table-removal-dubai-cover": {
+    src: "/images/articles/conference-table-removal-dubai-cover.webp",
+    og: "/images/articles/conference-table-removal-dubai-cover-1200x630.webp",
+    width: 1536,
+    height: 1024,
+    alt: "A long multi-section walnut-veneer boardroom conference table standing inside a glass-walled Dubai office meeting room with chairs cleared away, recessed central cable grommets open, and unplugged black power and HDMI cords neatly coiled beside a closed floor box on grey carpet tiles."
+  },
+  "conference-table-removal-dubai-body": {
+    src: "/images/articles/conference-table-removal-dubai-body.webp",
+    width: 1536,
+    height: 1024,
+    alt: "Two separated walnut-veneer conference table leaf panels resting vertically on a padded grey moving blanket against a plain office wall beside two detached matte-black steel leg frames, a zipper bag of bolts, and coiled unplugged cables."
+  },
+  "kids-ride-on-car-removal-dubai-cover": {
+    src: "/images/articles/kids-ride-on-car-removal-dubai-cover.webp",
+    og: "/images/articles/kids-ride-on-car-removal-dubai-cover-1200x630.webp",
+    width: 1536,
+    height: 1024,
+    alt: "A slightly scuffed, sun-faded red plastic children's electric ride-on toy car parked on cream stone pavers outside a bright Dubai villa garage door, with its coiled black wall charger and handheld remote resting on the seat."
+  },
+  "kids-ride-on-car-removal-dubai-body": {
+    src: "/images/articles/kids-ride-on-car-removal-dubai-body.webp",
+    width: 1536,
+    height: 1024,
+    alt: "A weathered light-blue plastic children's ride-on toy jeep inside a sunlit Dubai villa garage threshold, with its removable black plastic seat set aside on dry flattened cardboard beside an unplugged black sealed battery pack and coiled wall charger."
   }
 };
 
 /** Newest first. */
 export const filePosts = [
+  {
+    slug: "conference-table-removal-dubai",
+    title: "A conference table leaving a Dubai office without stopping the floor",
+    excerpt: "Isolate raised-floor power and AV cables first, identify whether the tabletop splits along hidden joiners, measure the freight lift, book the tower permit and clear one boardroom table cleanly.",
+    publishedAt: "2027-01-02T05:00:05.000Z",
+    cover: "conference-table-removal-dubai-cover",
+    services: ["commercial-junk-removal"],
+    seoTitle: "Conference Table Removal in Dubai: Unplug, Split, Clear",
+    seoDescription: "Plan conference table removal in Dubai: separate floor-box power and AV cables, measure multi-section tops, book the freight lift and clear one boardroom table.",
+    ogTitle: "The unplugged floor box, split leaves and freight lift",
+    ogDescription: "A conference table leaving a Dubai office without stopping the floor."
+  },
+  {
+    slug: "kids-ride-on-car-removal-dubai",
+    title: "A kids’ electric ride-on car leaving a garage, balcony or villa",
+    excerpt: "Lift the seat to check whether the sealed battery pack is dry and intact, unplug the charger, bag the remote and loose mirrors, measure balcony doors and route a ride-on car out cleanly.",
+    publishedAt: "2027-01-02T05:00:00.000Z",
+    cover: "kids-ride-on-car-removal-dubai-cover",
+    services: ["junk-removal"],
+    seoTitle: "Kids’ Ride-On Car Removal in Dubai: Battery, Body, Pickup",
+    seoDescription: "How to clear a broken or outgrown kids’ electric ride-on car in Dubai: check the sealed battery pack, unplug the charger, measure doorways and book pickup.",
+    ogTitle: "The checked battery, coiled charger and clear doorway",
+    ogDescription: "A kids’ electric ride-on car leaving a garage, balcony or villa."
+  },
   {
     slug: "christmas-tree-disposal-dubai",
     title: "Christmas tree disposal, removal and pickup after the holidays",
